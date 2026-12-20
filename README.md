@@ -112,6 +112,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Megatron LM](https://github.com/NVIDIA/Megatron-LM) — Framework for distributed pre-training and post-training of generative AI models. — `★18.8k` · `Python` · `#distributed-training` `#generative-ai` `#large-language-models`
 - [inkos](https://github.com/Narcooo/inkos) — Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content — `★11.8k` · `TypeScript` · `AGPL-3.0` · `#ai` `#ai-agent` `#ai-game`
 - [learning](https://github.com/amitness/learning) — A log of things I'm learning — `★7k` · `MIT` · `#deep-learning` `#generative-ai` `#learning-resources`
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Marketing, SEO & Growth
 
