@@ -152,6 +152,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 ### Research, Search & Data Analysis
 
+- [AI K-Stock Data](https://aikstockdata.com/en) — Free, keyless Korean stock data (KOSPI/KOSDAQ/KONEX T+1 settled closes & DART filings) as JSON/CSV and a remote MCP server (`https://mcp.aikstockdata.com/mcp`). No investment advice; non-commercial with attribution.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) — Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON. — `★222k` · `TypeScript` · `AGPL-3.0` · `#scraping` `#markdown` `#rag`
 - [langchain](https://github.com/langchain-ai/langchain) — The agent engineering platform. — `★151k` · `Python` · `MIT` · `#agents` `#ai` `#ai-agents`
 - [Generative Ai For Beginners](https://github.com/microsoft/generative-ai-for-beginners) — 21 Lessons, Get Started Building with Generative AI — `★126k` · `Jupyter Notebook` · `MIT` · `#ai` `#azure` `#chatgpt`
