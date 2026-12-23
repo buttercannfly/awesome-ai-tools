@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 116,
+  "entry_count": 117,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -2370,6 +2370,23 @@
       "submitted_by_ai": true,
       "agent": "Codex",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "elma",
+      "name": "Elma",
+      "url": "https://elma.sh/",
+      "description": "Email platform for transactional email, campaigns and automation on one contact graph, with deliverability monitoring. Free plan with 1,000 email credits a month; paid plans from $5 a month.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "email",
+        "transactional-email",
+        "marketing",
+        "automation"
+      ],
+      "affiliation": true,
+      "submitted_by": "richexplorer",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23"
     },
     {
       "slug": "firstsales",
