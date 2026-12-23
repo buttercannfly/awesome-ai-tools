@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 112,
+  "entry_count": 113,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -2459,6 +2459,22 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-20"
+    },
+    {
+      "slug": "seb-ai",
+      "name": "Seb AI",
+      "url": "https://sebaioffical.lovable.app",
+      "description": "AI chat provider with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1 models.",
+      "category": "other",
+      "tags": [
+        "chatbot",
+        "llm",
+        "ai-chat"
+      ],
+      "affiliation": true,
+      "submitted_by": "UnknownXExploits",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23"
     },
     {
       "slug": "spokesx",
