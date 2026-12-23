@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 114,
+  "entry_count": 115,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -2187,6 +2187,28 @@
       "pushed_at": "2026-12-09",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "autotouch-ai",
+      "name": "Autotouch AI",
+      "url": "https://www.autotouch.ai",
+      "description": "AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "sales",
+        "b2b",
+        "outreach",
+        "enrichment",
+        "crm"
+      ],
+      "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "affiliation": true,
+      "submitted_by": "nicolonic",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-16",
+      "stars": 0,
+      "license": "MIT"
     },
     {
       "slug": "moon-catcher-wire",
