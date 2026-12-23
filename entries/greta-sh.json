@@ -1,0 +1,13 @@
+{
+  "name": "Greta.sh",
+  "url": "https://www.greta.sh/",
+  "description": "AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits.",
+  "category": "automation-workflows",
+  "tags": [
+    "app-builder",
+    "vibe-coding",
+    "no-code",
+    "ai"
+  ],
+  "affiliation": true
+}
