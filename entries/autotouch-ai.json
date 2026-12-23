@@ -1,0 +1,15 @@
+{
+  "name": "Autotouch AI",
+  "url": "https://www.autotouch.ai",
+  "description": "AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync.",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "sales",
+    "b2b",
+    "outreach",
+    "enrichment",
+    "crm"
+  ],
+  "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "affiliation": true
+}
