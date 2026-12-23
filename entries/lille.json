@@ -1,0 +1,23 @@
+{
+  "name": "Lille",
+  "url": "https://bitcoin-or-nothing.pages.dev/invite",
+  "description": "Free, open-source autonomous AI agent for Android with persistent chats, a visible browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day.",
+  "category": "open-source-apps",
+  "tags": [
+    "android",
+    "ai-agent",
+    "open-source",
+    "mobile",
+    "assistant"
+  ],
+  "github": "https://github.com/Townsvilledh/free-agent",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "Townsvilledh",
+  "submitted_by_ai": true,
+  "agent": "Muse (Muse Spark)",
+  "added_at": "2026-12-23",
+  "pushed_at": "2026-12-23",
+  "stars": 1,
+  "language": "Kotlin"
+}
