@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-127-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-128-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`127` active · `99` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`128` active · `99` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (35)](#design-image-audio-video) · [Research, Search & Data Analysis (37)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (3)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
+[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (37)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (3)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
 
 ---
 
@@ -110,6 +110,7 @@
 - [ResizeImage.dev](https://resizeimage.dev/) — Resize, crop and convert images entirely in your browser with no file uploads. Set exact pixel dimensions, percentage scaling, or social media presets. — `#image-resizer` `#crop` `#image-converter`
 - [Screentell](https://screentell.com/) — Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. — `#screen-recorder` `#video-editor` `#browser`
 - [SpokesX](https://www.spokesx.com/) — Multi-brand AI spokesperson video studio with reusable AI actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools. — `#video` `#spokesperson` `#marketing`
+- [SynthPulse](https://synthpulseai.com/) — Browser AI music, image, and video studio with multi-scene audio-to-music-video workflow and free no-login lyrics and song title tools. — `#ai-music` `#music-video` `#audio`
 
 ### Research, Search & Data Analysis
 
@@ -272,4 +273,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **127** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **128** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
