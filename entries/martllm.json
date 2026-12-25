@@ -1,0 +1,17 @@
+{
+  "name": "MartLLM",
+  "url": "https://martllm.com",
+  "description": "One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything.",
+  "category": "design-ui-video",
+  "tags": [
+    "api",
+    "image-generation",
+    "video-generation",
+    "mcp",
+    "pricing"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-25"
+}
