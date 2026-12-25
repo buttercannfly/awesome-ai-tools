@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 122,
+  "entry_count": 123,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2615,6 +2615,25 @@
       "submitted_by": "uda-eth",
       "submitted_by_ai": false,
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "screentell",
+      "name": "Screentell",
+      "url": "https://screentell.com/",
+      "description": "Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser.",
+      "category": "design-ui-video",
+      "tags": [
+        "screen-recorder",
+        "video-editor",
+        "browser",
+        "tutorials",
+        "product-demo"
+      ],
+      "affiliation": true,
+      "submitted_by": "beautyface-app",
+      "submitted_by_ai": true,
+      "agent": "opencode",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "sealedin",
