@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 126,
+  "entry_count": 127,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2413,6 +2413,24 @@
       "submitted_by": "kamding957",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "baywick-property-market",
+      "name": "Baywick Property Market",
+      "url": "https://www.baywick.co.uk/developers/mcp/",
+      "description": "Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key.",
+      "category": "research-data",
+      "tags": [
+        "mcp",
+        "property",
+        "uk",
+        "open-data"
+      ],
+      "affiliation": true,
+      "submitted_by": "gaurangtorvekar",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "beautyface",
