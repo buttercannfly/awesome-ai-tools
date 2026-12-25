@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-128-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-129-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`128` active · `99` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`129` active · `100` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. — `★263` · `CC0-1.0` · `2026-12-25` · `#ai-startups` `#indie` `#directory`
 - [NeoMundi](https://neomundi.io/) — Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. — `★0` · `Python` · `Apache-2.0` · [GitHub](https://github.com/neomundi-io/neomundi-integrations) · `2026-12-25` · `#observability` `#n8n` `#evaluation`
 - [AIHuntList](https://aihuntlist.com/) — Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. — `2026-12-25` · `#ai-tools` `#ai-directory` `#discovery`
 - [AITrustList](https://aitrustlist.com/) — AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor's pros and cons with a last-verified date. Free to browse, no registration. — `2026-12-25` · `#ai-directory` `#ai-tools` `#discovery`
 - [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. — `Remote MCP` · `2026-12-25` · `#mcp` `#property` `#uk`
 - [Beautyface](https://beautyface.app/) — AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. — `2026-12-25` · `#ai-headshot` `#ai-photo` `#portrait`
-- [MartLLM](https://martllm.com/) — One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. — `2026-12-25` · `#api` `#image-generation` `#video-generation`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (37)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (3)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
+[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (37)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
 
 ---
 
@@ -186,6 +186,7 @@
 
 ### Indie AI Products & Micro-SaaS
 
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. — `★263` · `CC0-1.0` · `#ai-startups` `#indie` `#directory`
 - [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education`
 - [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm`
 - [OpeningsFirst](https://openingsfirst.com/) — Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker. — `#job-search` `#career` `#resume`
@@ -273,4 +274,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **128** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **129** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

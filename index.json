@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 128,
+  "entry_count": 129,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -1983,6 +1983,28 @@
       "pushed_at": "2026-12-21",
       "stars": 404,
       "language": "Vue"
+    },
+    {
+      "slug": "awesome-ai-startups",
+      "name": "Awesome AI Startups",
+      "url": "https://github.com/nowork-studio/awesome-ai-startups",
+      "description": "Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products.",
+      "category": "indie-micro-saas",
+      "tags": [
+        "ai-startups",
+        "indie",
+        "directory",
+        "awesome-list",
+        "saas"
+      ],
+      "github": "https://github.com/nowork-studio/awesome-ai-startups",
+      "affiliation": true,
+      "submitted_by": "ununununium",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 263,
+      "license": "CC0-1.0"
     },
     {
       "slug": "ai-panel",
