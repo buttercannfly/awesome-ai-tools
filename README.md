@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-125-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-126-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`125` active · `99` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`126` active · `99` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -37,13 +37,13 @@
 - [AITrustList](https://aitrustlist.com/) — AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor's pros and cons with a last-verified date. Free to browse, no registration. — `2026-12-25` · `#ai-directory` `#ai-tools` `#discovery`
 - [Beautyface](https://beautyface.app/) — AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. — `2026-12-25` · `#ai-headshot` `#ai-photo` `#portrait`
 - [MartLLM](https://martllm.com/) — One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. — `2026-12-25` · `#api` `#image-generation` `#video-generation`
-- [PalaPili](https://palapili.com/) — One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites. — `2026-12-25` · `#ai-image` `#ai-video` `#creative-studio`
+- [OpeningsFirst](https://openingsfirst.com/) — Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker. — `2026-12-25` · `#job-search` `#career` `#resume`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (35)](#design-image-audio-video) · [Research, Search & Data Analysis (36)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
+[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (35)](#design-image-audio-video) · [Research, Search & Data Analysis (36)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (3)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
 
 ---
 
@@ -186,6 +186,7 @@
 
 - [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education`
 - [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm`
+- [OpeningsFirst](https://openingsfirst.com/) — Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker. — `#job-search` `#career` `#resume`
 
 ### Other AI Tools & Products
 
@@ -270,4 +271,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **125** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **126** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

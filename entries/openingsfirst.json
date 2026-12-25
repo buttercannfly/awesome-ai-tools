@@ -1,0 +1,18 @@
+{
+  "name": "OpeningsFirst",
+  "url": "https://openingsfirst.com/",
+  "description": "Job search tool that works inside ChatGPT and Claude: finds jobs on 150,000+ company career pages in the US and India, tailors a résumé and tracks applications. One free application, then a paid membership. Submitted by its maker.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "job-search",
+    "career",
+    "resume",
+    "mcp",
+    "chatgpt"
+  ],
+  "affiliation": true,
+  "submitted_by": "arpitpatel25",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-25"
+}
