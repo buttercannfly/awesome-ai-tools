@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 120,
+  "entry_count": 121,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2372,6 +2372,25 @@
       "submitted_by": "kamding957",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "beautyface",
+      "name": "Beautyface",
+      "url": "https://beautyface.app/",
+      "description": "AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn.",
+      "category": "design-ui-video",
+      "tags": [
+        "ai-headshot",
+        "ai-photo",
+        "portrait",
+        "photo-editor",
+        "selfie"
+      ],
+      "affiliation": true,
+      "submitted_by": "beautyface-app",
+      "submitted_by_ai": true,
+      "agent": "opencode",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "beiluo-api-api",
