@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 124,
+  "entry_count": 125,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2230,6 +2230,28 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-11-10",
       "stars": 0
+    },
+    {
+      "slug": "neomundi",
+      "name": "NeoMundi",
+      "url": "https://neomundi.io/",
+      "description": "Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations.",
+      "category": "automation-workflows",
+      "tags": [
+        "observability",
+        "n8n",
+        "evaluation"
+      ],
+      "github": "https://github.com/neomundi-io/neomundi-integrations",
+      "affiliation": true,
+      "submitted_by": "Neomundi-Labs",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "Python",
+      "license": "Apache-2.0"
     },
     {
       "slug": "veselo-ai",
