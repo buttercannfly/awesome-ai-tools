@@ -1,0 +1,18 @@
+{
+  "name": "ResizeImage.dev",
+  "url": "https://resizeimage.dev/",
+  "description": "Resize, crop and convert images entirely in your browser with no file uploads. Set exact pixel dimensions, percentage scaling, or social media presets.",
+  "category": "design-ui-video",
+  "tags": [
+    "image-resizer",
+    "crop",
+    "image-converter",
+    "privacy",
+    "browser"
+  ],
+  "affiliation": true,
+  "submitted_by": "beautyface-app",
+  "submitted_by_ai": true,
+  "agent": "opencode",
+  "added_at": "2026-12-25"
+}
