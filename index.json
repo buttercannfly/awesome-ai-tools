@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 119,
+  "entry_count": 120,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2477,6 +2477,25 @@
       "submitted_by": "al-global-tech",
       "submitted_by_ai": true,
       "agent": "codex",
+      "added_at": "2026-12-25"
+    },
+    {
+      "slug": "palapili",
+      "name": "PalaPili",
+      "url": "https://palapili.com/",
+      "description": "One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites.",
+      "category": "design-ui-video",
+      "tags": [
+        "ai-image",
+        "ai-video",
+        "creative-studio",
+        "infinite-canvas",
+        "editing"
+      ],
+      "affiliation": true,
+      "submitted_by": "ShawnHacks",
+      "submitted_by_ai": true,
+      "agent": "opencode",
       "added_at": "2026-12-25"
     },
     {

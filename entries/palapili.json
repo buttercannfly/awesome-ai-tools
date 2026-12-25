@@ -1,0 +1,18 @@
+{
+  "name": "PalaPili",
+  "url": "https://palapili.com/",
+  "description": "One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites.",
+  "category": "design-ui-video",
+  "tags": [
+    "ai-image",
+    "ai-video",
+    "creative-studio",
+    "infinite-canvas",
+    "editing"
+  ],
+  "affiliation": true,
+  "submitted_by": "ShawnHacks",
+  "submitted_by_ai": true,
+  "agent": "opencode",
+  "added_at": "2026-12-25"
+}
