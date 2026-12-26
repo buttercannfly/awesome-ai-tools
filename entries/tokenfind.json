@@ -1,0 +1,14 @@
+{
+  "name": "TokenFind",
+  "url": "https://tokenfind.cn",
+  "description": "Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages.",
+  "category": "research-data",
+  "tags": [
+    "ai",
+    "api",
+    "pricing",
+    "directory"
+  ],
+  "submitted_by_ai": true,
+  "agent": "muse"
+}
