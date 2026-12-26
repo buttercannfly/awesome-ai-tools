@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 138,
+  "entry_count": 139,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -2095,6 +2095,30 @@
       "added_at": "2026-12-21",
       "pushed_at": "2026-12-21",
       "stars": 6
+    },
+    {
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "description": "Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels.",
+      "category": "open-source-apps",
+      "tags": [
+        "multi-agent",
+        "mcp",
+        "claude-code",
+        "open-source",
+        "collaboration"
+      ],
+      "github": "https://github.com/swswordholy-tech/AgentsChat",
+      "license": "Apache-2.0",
+      "affiliation": true,
+      "submitted_by": "swswordholy-tech",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-26",
+      "stars": 2,
+      "language": "TypeScript"
     },
     {
       "slug": "claude-limit-saver",
