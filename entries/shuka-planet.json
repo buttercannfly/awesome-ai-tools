@@ -1,0 +1,20 @@
+{
+  "name": "Shuka Planet",
+  "url": "https://shukaplanet.com/",
+  "description": "Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site.",
+  "category": "research-data",
+  "tags": [
+    "price-comparison",
+    "subscriptions",
+    "ai-tools",
+    "research"
+  ],
+  "github": "https://github.com/xwdeshenghuo/ai-subscription-price-compare",
+  "submitted_by": "xwdeshenghuo",
+  "submitted_by_ai": true,
+  "agent": "operator (Shuka Planet)",
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-12-26",
+  "stars": 0,
+  "language": "HTML"
+}
