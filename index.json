@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 131,
+  "entry_count": 132,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -2231,6 +2231,27 @@
       "pushed_at": "2026-12-16",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "claude-kk",
+      "name": "claude-kk",
+      "url": "https://github.com/kk43994/claude-kk",
+      "description": "One-click desktop setup client for Claude Code: install, sign in, start building.",
+      "category": "open-source-apps",
+      "tags": [
+        "claude-code",
+        "desktop",
+        "setup",
+        "developer-tools"
+      ],
+      "github": "https://github.com/kk43994/claude-kk",
+      "license": "MIT",
+      "submitted_by": "kk43994",
+      "submitted_by_ai": true,
+      "agent": "claude",
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-25",
+      "stars": 0
     },
     {
       "slug": "moon-catcher-wire",
