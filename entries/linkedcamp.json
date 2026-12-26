@@ -1,0 +1,15 @@
+{
+  "name": "LinkedCamp",
+  "url": "https://www.linkedcamp.com",
+  "description": "LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only.",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "linkedin",
+    "outreach",
+    "mcp",
+    "sales",
+    "paid"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true
+}
