@@ -3,8 +3,14 @@
   "url": "https://imixai.xyz/",
   "description": "A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog.",
   "category": "other",
-  "tags": ["api", "llm", "image-generation"],
+  "tags": [
+    "api",
+    "llm",
+    "image-generation"
+  ],
   "affiliation": true,
+  "submitted_by": "Answer159",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2026-12-26"
 }
