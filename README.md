@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-133-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-134-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`133` active · `101` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`134` active · `101` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -33,17 +33,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
 - [claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building. — `★0` · `MIT` · `2026-12-26` · `#claude-code` `#desktop` `#setup`
+- [Agentkit](https://agentkit.ai/) — Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. — `2026-12-26` · `#chatbot` `#customer-support`
 - [MixAI](https://imixai.xyz/) — A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. — `2026-12-26` · `#api` `#llm` `#image-generation`
 - [Take Dictation](https://takedictation.com/) — Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. — `2026-12-26` · `#macos` `#dictation` `#speech-to-text`
 - [TokenFind](https://tokenfind.cn/) — Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. — `2026-12-26` · `#ai` `#api` `#pricing`
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. — `★263` · `CC0-1.0` · `2026-12-25` · `#ai-startups` `#indie` `#directory`
-- [NeoMundi](https://neomundi.io/) — Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. — `★0` · `Python` · `Apache-2.0` · [GitHub](https://github.com/neomundi-io/neomundi-integrations) · `2026-12-25` · `#observability` `#n8n` `#evaluation`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (9)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (38)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (14)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
+[Productivity, Notes & Writing (9)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (38)](#research-search-data-analysis) · [Workflow Automation & No-Code (14)](#workflow-automation-no-code) · [Open-Source AI Web Apps (14)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
 
 ---
 
@@ -168,6 +168,7 @@
 - [AutoSwarm Shadow Adapter](https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter) — Zero-modification Human-in-the-Loop adapter for OpenOPC's agentic DAG runtime. — `★5.1k` · `Python` · `MIT` · `#agentic-ai` `#agentic-workflow` `#ai-employee`
 - [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp`
 - [NeoMundi](https://neomundi.io/) — Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. — `★0` · `Python` · `Apache-2.0` · [GitHub](https://github.com/neomundi-io/neomundi-integrations) · `#observability` `#n8n` `#evaluation`
+- [Agentkit](https://agentkit.ai/) — Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. — `#chatbot` `#customer-support`
 - [Greta.sh](https://www.greta.sh/) — AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits. — `#app-builder` `#vibe-coding` `#no-code`
 
 ### Open-Source AI Web Apps
@@ -278,4 +279,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **133** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **134** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

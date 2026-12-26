@@ -1,0 +1,14 @@
+{
+  "name": "Agentkit",
+  "url": "https://agentkit.ai",
+  "description": "Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs.",
+  "category": "automation-workflows",
+  "tags": [
+    "chatbot",
+    "customer-support"
+  ],
+  "submitted_by": "attentionhead",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-26"
+}
