@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 129,
-  "updated_at": "2026-12-25",
+  "entry_count": 130,
+  "updated_at": "2026-12-26",
   "entries": [
     {
       "slug": "firecrawl",
@@ -2807,6 +2807,23 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-25"
+    },
+    {
+      "slug": "tokenfind",
+      "name": "TokenFind",
+      "url": "https://tokenfind.cn",
+      "description": "Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages.",
+      "category": "research-data",
+      "tags": [
+        "ai",
+        "api",
+        "pricing",
+        "directory"
+      ],
+      "submitted_by": "langgoo5249-a11y",
+      "submitted_by_ai": true,
+      "agent": "muse",
+      "added_at": "2026-12-26"
     }
   ]
 }
