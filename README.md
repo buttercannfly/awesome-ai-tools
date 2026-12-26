@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-137-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-138-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`137` active · `102` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`138` active · `103` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [Aident Loadout](https://aident.ai/) — Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. — `★7` · `Shell` · `MIT` · [GitHub](https://github.com/Aident-AI/aident-skill) · `2026-12-26` · `#mcp` `#ai-agents` `#integrations`
 - [claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building. — `★0` · `MIT` · `2026-12-26` · `#claude-code` `#desktop` `#setup`
 - [Shuka Planet](https://shukaplanet.com/) — Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. — `★0` · `HTML` · [GitHub](https://github.com/xwdeshenghuo/ai-subscription-price-compare) · `2026-12-26` · `#price-comparison` `#subscriptions` `#ai-tools`
 - [Agentkit](https://agentkit.ai/) — Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. — `2026-12-26` · `#chatbot` `#customer-support`
 - [ImgAI](https://imgai.ai/) — A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. — `2026-12-26` · `#image-editing` `#product-photography` `#image-to-video`
 - [LinkedCamp](https://www.linkedcamp.com/) — LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only. — `2026-12-26` · `#linkedin` `#outreach` `#mcp`
-- [MixAI](https://imixai.xyz/) — A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. — `2026-12-26` · `#api` `#llm` `#image-generation`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (9)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (37)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (14)](#workflow-automation-no-code) · [Open-Source AI Web Apps (14)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
+[Productivity, Notes & Writing (9)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (37)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (15)](#workflow-automation-no-code) · [Open-Source AI Web Apps (14)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
 
 ---
 
@@ -169,6 +169,7 @@
 - [rig](https://github.com/0xPlaygrounds/rig) — ️ Build modular and scalable LLM Applications in Rust — `★9.5k` · `Rust` · `MIT` · `#agent` `#ai` `#artificial-intelligence`
 - [BentoML](https://github.com/bentoml/BentoML) — The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! — `★9k` · `Python` · `Apache-2.0` · `#ai-inference` `#deep-learning` `#generative-ai`
 - [AutoSwarm Shadow Adapter](https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter) — Zero-modification Human-in-the-Loop adapter for OpenOPC's agentic DAG runtime. — `★5.1k` · `Python` · `MIT` · `#agentic-ai` `#agentic-workflow` `#ai-employee`
+- [Aident Loadout](https://aident.ai/) — Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. — `★7` · `Shell` · `MIT` · [GitHub](https://github.com/Aident-AI/aident-skill) · `#mcp` `#ai-agents` `#integrations`
 - [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp`
 - [NeoMundi](https://neomundi.io/) — Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. — `★0` · `Python` · `Apache-2.0` · [GitHub](https://github.com/neomundi-io/neomundi-integrations) · `#observability` `#n8n` `#evaluation`
 - [Agentkit](https://agentkit.ai/) — Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. — `#chatbot` `#customer-support`
@@ -282,4 +283,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **137** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **138** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_

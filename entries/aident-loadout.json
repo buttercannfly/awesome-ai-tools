@@ -1,0 +1,21 @@
+{
+  "name": "Aident Loadout",
+  "url": "https://aident.ai",
+  "description": "Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup.",
+  "category": "automation-workflows",
+  "tags": [
+    "mcp",
+    "ai-agents",
+    "integrations"
+  ],
+  "github": "https://github.com/Aident-AI/aident-skill",
+  "affiliation": true,
+  "submitted_by": "ljhskyso",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-10-12",
+  "stars": 7,
+  "language": "Shell",
+  "license": "MIT"
+}
