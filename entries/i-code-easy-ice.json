@@ -1,0 +1,18 @@
+{
+  "name": "I Code Easy (ICE)",
+  "url": "https://icodeeasy.ai/",
+  "description": "I Code Easy is an independent, prepaid API gateway for multiple AI models. Developers pay by usage and can review costs in CNY for each request.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "api",
+    "developer-tools",
+    "llm",
+    "paid",
+    "ai-gateway"
+  ],
+  "affiliation": true,
+  "submitted_by": "icodeeasyai",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-26"
+}
