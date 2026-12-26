@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 136,
+  "entry_count": 137,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -2598,6 +2598,24 @@
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "imgai",
+      "name": "ImgAI",
+      "url": "https://imgai.ai/",
+      "description": "A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue.",
+      "category": "design-ui-video",
+      "tags": [
+        "image-editing",
+        "product-photography",
+        "image-to-video",
+        "voiceover"
+      ],
+      "affiliation": true,
+      "submitted_by": "princehuang",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-26"
     },
     {
       "slug": "linkedcamp",
