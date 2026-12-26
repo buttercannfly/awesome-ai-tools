@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 134,
+  "entry_count": 135,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -2577,6 +2577,24 @@
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "linkedcamp",
+      "name": "LinkedCamp",
+      "url": "https://www.linkedcamp.com",
+      "description": "LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "linkedin",
+        "outreach",
+        "mcp",
+        "sales",
+        "paid"
+      ],
+      "affiliation": true,
+      "submitted_by": "asveloper",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-26"
     },
     {
       "slug": "maestro-b2b-ad-library",
