@@ -1,0 +1,17 @@
+{
+  "name": "Take Dictation",
+  "url": "https://takedictation.com/",
+  "description": "Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card.",
+  "category": "productivity-writing",
+  "tags": [
+    "macos",
+    "dictation",
+    "speech-to-text",
+    "on-device"
+  ],
+  "affiliation": true,
+  "submitted_by": "smg-agent-ops[bot]",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-26"
+}

@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-130-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-131-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`130` active · `100` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`131` active · `100` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [Take Dictation](https://takedictation.com/) — Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. — `2026-12-26` · `#macos` `#dictation` `#speech-to-text`
 - [TokenFind](https://tokenfind.cn/) — Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. — `2026-12-26` · `#ai` `#api` `#pricing`
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. — `★263` · `CC0-1.0` · `2026-12-25` · `#ai-startups` `#indie` `#directory`
 - [NeoMundi](https://neomundi.io/) — Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. — `★0` · `Python` · `Apache-2.0` · [GitHub](https://github.com/neomundi-io/neomundi-integrations) · `2026-12-25` · `#observability` `#n8n` `#evaluation`
 - [AIHuntList](https://aihuntlist.com/) — Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. — `2026-12-25` · `#ai-tools` `#ai-directory` `#discovery`
 - [AITrustList](https://aitrustlist.com/) — AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor's pros and cons with a last-verified date. Free to browse, no registration. — `2026-12-25` · `#ai-directory` `#ai-tools` `#discovery`
-- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. — `Remote MCP` · `2026-12-25` · `#mcp` `#property` `#uk`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (38)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
+[Productivity, Notes & Writing (9)](#productivity-notes-writing) · [Marketing, SEO & Growth (8)](#marketing-seo-growth) · [Design, Image, Audio & Video (36)](#design-image-audio-video) · [Research, Search & Data Analysis (38)](#research-search-data-analysis) · [Workflow Automation & No-Code (13)](#workflow-automation-no-code) · [Open-Source AI Web Apps (13)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (4)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (10)](#other-ai-tools-products)
 
 ---
 
@@ -61,6 +61,7 @@
 - [All AI Data API](https://allai-api.allaihq.workers.dev/) — Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. — `★0` · `Python` · `MIT` · [GitHub](https://github.com/aifusionone/allai-mcp) · `#mcp` `#api` `#documents`
 - [ALL AI FORMS](https://allaiforms.com/) — Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server. — `#mcp` `#api` `#forms`
 - [Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/) — Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission. — `#mcp` `#writing` `#fiction`
+- [Take Dictation](https://takedictation.com/) — Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. — `#macos` `#dictation` `#speech-to-text`
 
 ### Marketing, SEO & Growth
 
@@ -275,4 +276,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **130** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **131** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
