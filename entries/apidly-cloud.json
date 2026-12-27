@@ -1,0 +1,12 @@
+{
+  "name": "Apidly Cloud",
+  "url": "https://apidly.com/",
+  "description": "GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server.",
+  "category": "other",
+  "tags": [
+    "gpu",
+    "inference",
+    "infrastructure",
+    "developer-tools"
+  ]
+}
