@@ -1,0 +1,15 @@
+{
+  "name": "AI Agent Approval Policy Builder",
+  "url": "https://agentsfinance.io/free-tools/ai-agent-approval-policy/",
+  "description": "Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up.",
+  "category": "automation-workflows",
+  "tags": [
+    "finance",
+    "ai-agents",
+    "governance",
+    "approval",
+    "free"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true
+}
