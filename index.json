@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 157,
+  "entry_count": 158,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -2841,6 +2841,25 @@
       "agent": "opencode",
       "added_at": "2026-12-25",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "airscale",
+      "name": "Airscale",
+      "url": "https://airscale.io",
+      "description": "Build targeted prospect lists, find verified emails and phone numbers, and enrich your leads with Airscale's 30+ data providers and AI research tools.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "sales",
+        "b2b",
+        "prospecting",
+        "enrichment",
+        "mcp"
+      ],
+      "affiliation": true,
+      "submitted_by": "ViceScale",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-28"
     },
     {
       "slug": "aitrustlist",

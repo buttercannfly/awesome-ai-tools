@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-157-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-158-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`157` active · `109` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`158` active · `109` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,14 +53,14 @@
 - [aiFetchly](https://www.aifetchly.com/) — Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. — `★3` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/robertzengcn/aiFetchly) · `2026-12-28` · `#ai-agent` `#automation` `#local-first`
 - [consc.app](https://consc.app/) — Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#ai-agents` `#mcp` `#open-source`
 - [SpideyData](https://kieapi.com/) — Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `2026-12-28` · `#serp` `#seo` `#mcp`
+- [Airscale](https://airscale.io/) — Build targeted prospect lists, find verified emails and phone numbers, and enrich your leads with Airscale's 30+ data providers and AI research tools. — `2026-12-28` · `#sales` `#b2b` `#prospecting`
 - [Enhanciar](https://enhanciar.in/) — Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `2026-12-28` · `#company-knowledge` `#productivity` `#ai-assistant`
-- [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) — Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams. — `2026-12-28` · `#ai-tutor` `#education` `#geometry`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (11)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (43)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (7)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (43)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (7)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -89,6 +89,7 @@
 - [BulkPublish](https://www.bulkpublish.com/) — Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `#social-media` `#scheduling` `#mcp`
 - [Autotouch AI](https://www.autotouch.ai/) — AI sales engagement workspace combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences across email, LinkedIn and dialer, unified inbox, and 2-way Attio/HubSpot CRM sync. — `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `#sales` `#b2b` `#outreach`
 - [Adspy](https://www.adspy.sh/) — Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. — `#advertising` `#ad-research` `#mcp`
+- [Airscale](https://airscale.io/) — Build targeted prospect lists, find verified emails and phone numbers, and enrich your leads with Airscale's 30+ data providers and AI research tools. — `#sales` `#b2b` `#prospecting`
 - [Elma](https://elma.sh/) — Email platform for transactional email, campaigns and automation on one contact graph, with deliverability monitoring. Free plan with 1,000 email credits a month; paid plans from $5 a month. — `#email` `#transactional-email` `#marketing`
 - [FirstSales](https://firstsales.io/) — AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. — `#sales` `#cold-email` `#outreach`
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) — Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports. — `#marketing-analytics` `#reporting` `#ai-agent`
@@ -319,4 +320,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **157** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **158** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
