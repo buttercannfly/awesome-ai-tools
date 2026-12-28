@@ -1,0 +1,14 @@
+{
+  "name": "高斯课堂（ai-teacher.me）",
+  "url": "https://ai-teacher.me/",
+  "description": "Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "ai-tutor",
+    "education",
+    "geometry"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
