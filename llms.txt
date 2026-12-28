@@ -35,6 +35,7 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - https://github.com/buttercannfly/awesome-seo-tools — Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
 
 ## Top Active Entries (60 / 157)
+- [Kylrix](https://kylrix.tech) [★20] (open-source-apps): Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) [★2] (open-source-apps): Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) [★225k] (research-data): Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.
 - [n8n](https://github.com/n8n-io/n8n) [★215k] (automation-workflows): Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations.
@@ -94,6 +95,5 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - [rig](https://github.com/0xPlaygrounds/rig) [★9.5k] (automation-workflows): ️ Build modular and scalable LLM Applications in Rust
 - [morphic](https://github.com/miurla/morphic) [★9.4k] (design-ui-video): An AI-powered search engine with a generative UI
 - [BentoML](https://github.com/bentoml/BentoML) [★9k] (automation-workflows): The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!
-- [evidently](https://github.com/evidentlyai/evidently) [★8.2k] (research-data): Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.
 
 _(Showing top 60 of 157 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json for the complete catalog.)_

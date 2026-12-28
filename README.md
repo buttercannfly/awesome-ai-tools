@@ -32,6 +32,7 @@
 
 > Projects displaying a verified `Live-Verified` badge back to this directory.
 
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#ai` `#agents` `#secrets`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · `#multi-agent` `#mcp` `#claude-code`
 
 ---
@@ -48,7 +49,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
-- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#ai` `#agents` `#secrets`
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#ai` `#agents` `#secrets`
 - [aiFetchly](https://www.aifetchly.com/) — Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. — `★3` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/robertzengcn/aiFetchly) · `2026-12-28` · `#ai-agent` `#automation` `#local-first`
 - [consc.app](https://consc.app/) — Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#ai-agents` `#mcp` `#open-source`
 - [SpideyData](https://kieapi.com/) — Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `2026-12-28` · `#serp` `#seo` `#mcp`
@@ -204,6 +205,7 @@
 
 ### Open-Source AI Web Apps
 
+- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#ai` `#agents` `#secrets`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · `#multi-agent` `#mcp` `#claude-code`
 - [Open WebUI](https://github.com/open-webui/open-webui) — User-friendly, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, tools, and RAG. — `★162k` · `+681 ★/7d` · `Svelte` · `MIT` · `#self-hosted` `#chat-ui` `#ollama`
 - [LobeChat](https://github.com/lobehub/lobehub) — Open-source modern AI chat workspace supporting multiple LLM providers, agents, plugins, and knowledge bases. — `★87k` · `+173 ★/7d` · `TypeScript` · `Apache-2.0` · `#chat-ui` `#agents` `#open-source`
@@ -216,7 +218,6 @@
 - [koog](https://github.com/JetBrains/koog) — Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser... — `★4.7k` · `+1 ★/7d` · `Kotlin` · `Apache-2.0` · `#agentframework` `#agentic-ai` `#agents`
 - [Nexior](https://github.com/AceDataCloud/Nexior) — Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation. — `★404` · `Vue` · `MIT` · `#self-hosted` `#image-editing` `#video`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★67` · `+10 ★/7d` · `Go` · `MIT` · `#ai-gateway` `#self-hosted` `#openai`
-- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#ai` `#agents` `#secrets`
 - [aiFetchly](https://www.aifetchly.com/) — Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. — `★3` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/robertzengcn/aiFetchly) · `#ai-agent` `#automation` `#local-first`
 - [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. — `★2` · `Rust` · `MIT` · `#claude` `#cli` `#rust`
 - [consc.app](https://consc.app/) — Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `#ai-agents` `#mcp` `#open-source`
