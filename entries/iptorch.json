@@ -1,7 +1,7 @@
 {
   "name": "IPtorch",
   "url": "https://iptorch.com/",
-  "description": "Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector.",
+  "description": "Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 6.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector.",
   "category": "research-data",
   "tags": [
     "patents",
