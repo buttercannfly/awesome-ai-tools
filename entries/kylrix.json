@@ -1,0 +1,23 @@
+{
+  "name": "Kylrix",
+  "url": "https://kylrix.tech",
+  "description": "Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP.",
+  "category": "open-source-apps",
+  "tags": [
+    "ai",
+    "agents",
+    "secrets",
+    "memory",
+    "mcp"
+  ],
+  "github": "https://github.com/Kylrix/kylrix",
+  "license": "AGPL-3.0",
+  "affiliation": true,
+  "submitted_by": "nathfavour",
+  "submitted_by_ai": true,
+  "agent": "qoder",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-28",
+  "stars": 20,
+  "language": "TypeScript"
+}
