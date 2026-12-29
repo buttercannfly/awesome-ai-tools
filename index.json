@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 159,
-  "updated_at": "2026-12-28",
+  "entry_count": 160,
+  "updated_at": "2026-12-29",
   "entries": [
     {
       "slug": "firecrawl",
@@ -2592,6 +2592,28 @@
       "added_at": "2026-12-26",
       "pushed_at": "2026-12-25",
       "stars": 0
+    },
+    {
+      "slug": "clipreap",
+      "name": "ClipReap",
+      "url": "https://freeaiclipper.com/",
+      "description": "Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game).",
+      "category": "design-ui-video",
+      "tags": [
+        "video-clipping",
+        "ffmpeg",
+        "shorts",
+        "captions",
+        "ai-video"
+      ],
+      "github": "https://github.com/xxrenzhe/ai-video-clipper-benchmark",
+      "license": "MIT",
+      "submitted_by": "xxrenzhe",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
+      "stars": 0,
+      "language": "Shell"
     },
     {
       "slug": "moon-catcher-wire",

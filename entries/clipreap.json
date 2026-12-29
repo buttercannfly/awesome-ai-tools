@@ -11,5 +11,11 @@
     "ai-video"
   ],
   "github": "https://github.com/xxrenzhe/ai-video-clipper-benchmark",
-  "license": "MIT"
+  "license": "MIT",
+  "submitted_by": "xxrenzhe",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-29",
+  "pushed_at": "2026-12-29",
+  "stars": 0,
+  "language": "Shell"
 }
