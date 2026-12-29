@@ -1,0 +1,16 @@
+{
+  "name": "Agent Parts",
+  "url": "https://agentparts.dev/data/landscape/",
+  "description": "Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources.",
+  "category": "research-data",
+  "tags": [
+    "ai-agents",
+    "developer-tools",
+    "sdk",
+    "api",
+    "tool-discovery"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
