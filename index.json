@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 160,
+  "entry_count": 161,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -2209,6 +2209,28 @@
       "pushed_at": "2026-12-25",
       "stars": 263,
       "license": "CC0-1.0"
+    },
+    {
+      "slug": "dsh-explore",
+      "name": "DSH Explore",
+      "url": "https://dshapp.ai/",
+      "description": "Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution.",
+      "category": "design-ui-video",
+      "tags": [
+        "creative-coding",
+        "3d",
+        "prototyping",
+        "deepseek-harness"
+      ],
+      "github": "https://github.com/beacon-ai-labs/dsh-explore",
+      "license": "Custom",
+      "affiliation": true,
+      "submitted_by": "jasonjin-ai",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-28",
+      "stars": 78
     },
     {
       "slug": "ai-panel",

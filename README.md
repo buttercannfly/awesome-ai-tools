@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-160-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-161-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`160` active · `111` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`161` active · `112` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [DSH Explore](https://dshapp.ai/) — Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. — `★78` · `Custom` · [GitHub](https://github.com/beacon-ai-labs/dsh-explore) · `2026-12-29` · `#creative-coding` `#3d` `#prototyping`
 - [ClipReap](https://freeaiclipper.com/) — Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). — `★0` · `Shell` · `MIT` · [GitHub](https://github.com/xxrenzhe/ai-video-clipper-benchmark) · `2026-12-29` · `#video-clipping` `#ffmpeg` `#shorts`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#product-demo` `#storyboard`
 - [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#ai` `#agents` `#secrets`
 - [aiFetchly](https://www.aifetchly.com/) — Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. — `★3` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/robertzengcn/aiFetchly) · `2026-12-28` · `#ai-agent` `#automation` `#local-first`
 - [consc.app](https://consc.app/) — Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#ai-agents` `#mcp` `#open-source`
-- [SpideyData](https://kieapi.com/) — Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `2026-12-28` · `#serp` `#seo` `#mcp`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (41)](#design-image-audio-video) · [Research, Search & Data Analysis (43)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (7)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (43)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (7)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -123,6 +123,7 @@
 - [pollinations](https://github.com/pollinations/pollinations) — Your Friendly Open-Source Gen-AI Platform — `★5.4k` · `TypeScript` · `MIT` · `#ai-agents` `#ai-api` `#generative-ai`
 - [dramaclaw](https://github.com/dramaclaw/dramaclaw) — A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. \| 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可 — `★5.2k` · `TypeScript` · `#ai-agent` `#ai-filmmaking` `#ai-video`
 - [H2o Llmstudio](https://github.com/h2oai/h2o-llmstudio) — H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/ — `★5.2k` · `Python` · `Apache-2.0` · `#ai` `#chatbot` `#chatgpt`
+- [DSH Explore](https://dshapp.ai/) — Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. — `★78` · `Custom` · [GitHub](https://github.com/beacon-ai-labs/dsh-explore) · `#creative-coding` `#3d` `#prototyping`
 - [ClipReap](https://freeaiclipper.com/) — Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). — `★0` · `Shell` · `MIT` · [GitHub](https://github.com/xxrenzhe/ai-video-clipper-benchmark) · `#video-clipping` `#ffmpeg` `#shorts`
 - [NeuLume OCR](https://ocr.neulume.ai/en/) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · [GitHub](https://github.com/neulume/neulume-ocr-mcp) · `#ocr` `#video` `#subtitles`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. — `★0` · `Python` · `MIT` · `#video` `#product-demo` `#storyboard`
@@ -322,4 +323,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **160** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **161** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
