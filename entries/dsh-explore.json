@@ -1,0 +1,17 @@
+{
+  "name": "DSH Explore",
+  "url": "https://dshapp.ai/",
+  "description": "Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution.",
+  "category": "design-ui-video",
+  "tags": [
+    "creative-coding",
+    "3d",
+    "prototyping",
+    "deepseek-harness"
+  ],
+  "github": "https://github.com/beacon-ai-labs/dsh-explore",
+  "license": "Custom",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
