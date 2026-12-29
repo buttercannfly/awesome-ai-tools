@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-163-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-164-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`163` active · `112` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`164` active · `112` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -54,13 +54,13 @@
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#product-demo` `#storyboard`
 - [AgencyX](https://agencyx.dev/) — Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month. — `Proprietary` · `2026-12-29` · `#website-builder` `#ai-assistant` `#mcp`
 - [Agent Parts](https://agentparts.dev/data/landscape/) — Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. — `2026-12-29` · `#ai-agents` `#developer-tools` `#sdk`
-- [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#ai` `#agents` `#secrets`
+- [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private. — `2026-12-29` · `#benchmarks` `#mcp` `#llm`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (44)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (8)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (45)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (8)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -184,6 +184,7 @@
 - [AllAITools.app](https://allaitools.app/) — Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints. — `#ai-directory` `#ai-tools` `#comparison`
 - [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. — `Remote MCP` · `#mcp` `#property` `#uk`
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper) — Returns Google Jobs listings as structured data with title, company, location, salary and apply links. — `#jobs` `#search` `#scraping`
+- [Gradually AI Benchmarks](https://mcp.gradually.ai/) — Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private. — `#benchmarks` `#mcp` `#llm`
 - [IPtorch](https://iptorch.com/) — Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 6.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. — `#patents` `#prior-art` `#legal`
 - [Keenable](https://keenable.ai/) — Web search and page fetch API for AI agents, with official Python and TypeScript SDKs, a CLI and a hosted MCP server. — `#search` `#web-search` `#api`
 - [RedCopilot](https://redcopilot.certifiedkarma.com/) — AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. — `#reddit` `#market-research` `#social-listening`
@@ -325,4 +326,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **163** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **164** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

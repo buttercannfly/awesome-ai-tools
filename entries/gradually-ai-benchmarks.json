@@ -1,0 +1,15 @@
+{
+  "name": "Gradually AI Benchmarks",
+  "url": "https://mcp.gradually.ai/",
+  "description": "Compare up to five language models by task or overall Gradually Meta-Score and look up image generation benchmarks in your assistant. The hosted MCP server is free and read-only. Its source code is private.",
+  "category": "research-data",
+  "tags": [
+    "benchmarks",
+    "mcp",
+    "llm"
+  ],
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-29"
+}
