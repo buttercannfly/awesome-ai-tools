@@ -1,0 +1,22 @@
+{
+  "name": "FieldGrid",
+  "url": "https://fieldgrid-mcp.pages.dev",
+  "description": "Key-free remote MCP server and REST API with 18 live read-only web data tools for App Store, Google Play, Shopify, ATS job boards, Chrome Web Store, Y Combinator, Hacker News, and Bluesky.",
+  "category": "research-data",
+  "tags": [
+    "mcp",
+    "web-data",
+    "api",
+    "app-store",
+    "shopify"
+  ],
+  "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "viewcourier",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-29",
+  "pushed_at": "2026-12-29",
+  "stars": 0,
+  "language": "JavaScript"
+}
