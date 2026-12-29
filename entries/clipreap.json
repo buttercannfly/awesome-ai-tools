@@ -1,0 +1,15 @@
+{
+  "name": "ClipReap",
+  "url": "https://freeaiclipper.com/",
+  "description": "Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game).",
+  "category": "design-ui-video",
+  "tags": [
+    "video-clipping",
+    "ffmpeg",
+    "shorts",
+    "captions",
+    "ai-video"
+  ],
+  "github": "https://github.com/xxrenzhe/ai-video-clipper-benchmark",
+  "license": "MIT"
+}
