@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-162-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-163-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`162` active · `112` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`163` active · `112` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,15 +52,15 @@
 - [DSH Explore](https://dshapp.ai/) — Try interactive 3D scenes and web apps in a browser, then use a DeepSeek Harness plugin to draft coding prompts from supported projects with attribution. — `★78` · `Custom` · [GitHub](https://github.com/beacon-ai-labs/dsh-explore) · `2026-12-29` · `#creative-coding` `#3d` `#prototyping`
 - [ClipReap](https://freeaiclipper.com/) — Browser-based free AI video clipper turning long YouTube, Twitch, and podcast videos into captioned 9:16 vertical clips with 7 full-frame layouts (Title bar, Blur fill, Facecam + full game). — `★0` · `Shell` · `MIT` · [GitHub](https://github.com/xxrenzhe/ai-video-clipper-benchmark) · `2026-12-29` · `#video-clipping` `#ffmpeg` `#shorts`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#product-demo` `#storyboard`
+- [AgencyX](https://agencyx.dev/) — Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month. — `Proprietary` · `2026-12-29` · `#website-builder` `#ai-assistant` `#mcp`
 - [Agent Parts](https://agentparts.dev/data/landscape/) — Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. — `2026-12-29` · `#ai-agents` `#developer-tools` `#sdk`
 - [Kylrix](https://kylrix.tech/) — Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP. — ✨ `Verified` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#ai` `#agents` `#secrets`
-- [aiFetchly](https://www.aifetchly.com/) — Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge. — `★3` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/robertzengcn/aiFetchly) · `2026-12-28` · `#ai-agent` `#automation` `#local-first`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (44)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (7)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (11)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (44)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (18)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (8)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -233,6 +233,7 @@
 
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — Curated list of indie-built AI startups focusing on bootstrapped, pre-seed, and angel-funded products. — `★263` · `CC0-1.0` · `#ai-startups` `#indie` `#directory`
 - [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education`
+- [AgencyX](https://agencyx.dev/) — Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month. — `Proprietary` · `#website-builder` `#ai-assistant` `#mcp`
 - [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm`
 - [I Code Easy (ICE)](https://icodeeasy.ai/) — I Code Easy is an independent, prepaid API gateway for multiple AI models. Developers pay by usage and can review costs in CNY for each request. — `#api` `#developer-tools` `#llm`
 - [Notchi](https://notch.website/) — Local-first personal AI for Mac that lives in the notch/menu bar, with managed models and BYOK; macOS 14+. Download and claim by Dec 31, 2026 to keep it free forever; $19 one-time after. — `#macos` `#personal-ai` `#menu-bar`
@@ -324,4 +325,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **162** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **163** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
