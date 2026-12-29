@@ -1,0 +1,16 @@
+{
+  "name": "AgencyX",
+  "url": "https://agencyx.dev/",
+  "description": "Hosted website builder for small businesses. Edit pages by clicking, with a built-in AI assistant, or from Claude, ChatGPT and other agents over MCP. Free plan: 1 editor and 10 pages; paid plans from US$15 per editor per site a month.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "website-builder",
+    "ai-assistant",
+    "mcp",
+    "small-business"
+  ],
+  "license": "Proprietary",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
