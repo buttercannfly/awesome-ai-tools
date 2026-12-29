@@ -2687,7 +2687,7 @@
       "slug": "product-launch-video",
       "name": "Product Launch Video",
       "url": "https://github.com/BNB-LG/product-launch-video",
-      "description": "Turn a product brief or screen recording into an editable shot list and render an MP4 locally with Python and FFmpeg. Optional AI-generated inserts use a paid API.",
+      "description": "Build an editable storyboard and a 12–60 second product demo locally with Python and FFmpeg, without an API key. Version 1.0.1 pauses new paid generation and keeps read-only estimates and existing-task recovery.",
       "category": "design-ui-video",
       "tags": [
         "video",
@@ -2697,15 +2697,15 @@
         "agent-skills"
       ],
       "github": "https://github.com/BNB-LG/product-launch-video",
+      "license": "MIT",
       "affiliation": true,
       "submitted_by": "BNB-LG",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-28",
-      "pushed_at": "2026-12-28",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
       "stars": 0,
-      "language": "Python",
-      "license": "MIT"
+      "language": "Python"
     },
     {
       "slug": "shuka-planet",
