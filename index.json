@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 164,
+  "entry_count": 165,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -3108,6 +3108,24 @@
       "agent": "Codex",
       "added_at": "2026-12-19",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "dicta",
+      "name": "Dicta",
+      "url": "https://actnow.dev/dicta",
+      "description": "Mac app that records meetings without a bot and turns them into transcripts with speaker labels and summaries, using models on the Mac. Apple silicon, macOS 15 or later. Closed source; paid once after a 15-day trial.",
+      "category": "productivity-writing",
+      "tags": [
+        "macos",
+        "meeting-notes",
+        "transcription",
+        "local-ai"
+      ],
+      "affiliation": true,
+      "submitted_by": "hehehai",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "elma",
