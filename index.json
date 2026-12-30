@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 166,
-  "updated_at": "2026-12-29",
+  "entry_count": 167,
+  "updated_at": "2026-12-30",
   "entries": [
     {
       "slug": "firecrawl",
@@ -2820,6 +2820,25 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "58q8-goathub-58q8",
+      "name": "58q8 山羊胡导航 (GoatHub 58q8)",
+      "url": "https://www.58q8.com/scenes",
+      "description": "Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores.",
+      "category": "research-data",
+      "tags": [
+        "ai-tools",
+        "comparison",
+        "free-quota",
+        "china",
+        "workflow"
+      ],
+      "affiliation": true,
+      "submitted_by": "xujinlong76-star",
+      "submitted_by_ai": true,
+      "agent": "Muse browser agent",
+      "added_at": "2026-12-30"
     },
     {
       "slug": "60db",
