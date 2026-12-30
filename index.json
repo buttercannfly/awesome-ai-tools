@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 167,
+  "entry_count": 168,
   "updated_at": "2026-12-30",
   "entries": [
     {
@@ -2451,6 +2451,29 @@
       "pushed_at": "2026-12-15",
       "stars": 1,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "chattable",
+      "name": "ChatTable",
+      "url": "https://garyxie-ing.github.io/chattable/",
+      "description": "Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key.",
+      "category": "open-source-apps",
+      "tags": [
+        "multi-agent",
+        "ai-chat",
+        "self-hosted",
+        "ollama",
+        "open-source"
+      ],
+      "github": "https://github.com/Garyxie-ing/chattable",
+      "license": "MIT",
+      "submitted_by": "Garyxie-ing",
+      "submitted_by_ai": true,
+      "agent": "Muse (on behalf of the project maintaine",
+      "added_at": "2026-12-30",
+      "pushed_at": "2026-12-22",
+      "stars": 1,
+      "language": "TypeScript"
     },
     {
       "slug": "consc-app",
