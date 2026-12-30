@@ -1,0 +1,15 @@
+{
+  "name": "ZhiSheng Radar (智省雷达)",
+  "url": "https://aivipradar.com/",
+  "description": "Real-time AI subscription price tracker, global regional pricing calculator, and LLM API relay rate comparator with a local zero-upload /v1/models speed tester.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "ai",
+    "pricing",
+    "llm-api",
+    "comparison",
+    "productivity"
+  ],
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
