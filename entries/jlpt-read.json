@@ -1,0 +1,17 @@
+{
+  "name": "JLPT Read",
+  "url": "https://jlptread.com/app",
+  "description": "Japanese graded-reading platform (JLPT N5-N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "japanese",
+    "language-learning",
+    "education",
+    "reading",
+    "mobile-app"
+  ],
+  "submitted_by": "hehehai",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-30"
+}
