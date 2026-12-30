@@ -1,0 +1,21 @@
+{
+  "name": "Altworthy MCP",
+  "url": "https://altworthy.com/agents",
+  "description": "Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources.",
+  "category": "research-data",
+  "tags": [
+    "mcp",
+    "research",
+    "software",
+    "alternatives",
+    "ownership"
+  ],
+  "github": "https://github.com/robertkeus/altworthy-mcp",
+  "affiliation": true,
+  "submitted_by": "robertkeus",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "stars": 0
+}
