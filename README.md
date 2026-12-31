@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-173-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-174-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`173` active · `116` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`174` active · `117` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [The Late Edition](https://lidnight.app/en/intel/) — Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. — `★0` · `MIT` · [GitHub](https://github.com/whereisdw/claude-code-breaking-changes) · `2026-12-31` · `#ai` `#coding-agents` `#changelog`
 - [WorldMoney Board](https://worldmoney.klcautomation.net/) — A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-31` · `#ai-agents` `#mcp` `#playbooks`
 - [XPilot](https://xpilot.one/en/) — X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. — `2026-12-31` · `#social-media` `#twitter` `#writing`
 - [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `2026-12-30` · `#multi-agent` `#ai-chat` `#self-hosted`
 - [Altworthy MCP](https://altworthy.com/agents) — Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. — `★0` · [GitHub](https://github.com/robertkeus/altworthy-mcp) · `2026-12-30` · `#mcp` `#research` `#software`
 - [58q8 山羊胡导航 (GoatHub 58q8)](https://www.58q8.com/scenes) — Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. — `2026-12-30` · `#ai-tools` `#comparison` `#free-quota`
-- [JLPT Read](https://jlptread.com/app) — Japanese graded-reading platform (JLPT N5-N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools. — `2026-12-30` · `#japanese` `#language-learning` `#education`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (13)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (48)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (19)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (13)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (19)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -182,6 +182,7 @@
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/) — Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. — `★0` · [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) · `#crypto` `#news` `#mcp`
 - [Shuka Planet](https://shukaplanet.com/) — Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. — `★0` · `HTML` · [GitHub](https://github.com/xwdeshenghuo/ai-subscription-price-compare) · `#price-comparison` `#subscriptions` `#ai-tools`
 - [SpideyData](https://kieapi.com/) — Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `#serp` `#seo` `#mcp`
+- [The Late Edition](https://lidnight.app/en/intel/) — Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. — `★0` · `MIT` · [GitHub](https://github.com/whereisdw/claude-code-breaking-changes) · `#ai` `#coding-agents` `#changelog`
 - [58q8 山羊胡导航 (GoatHub 58q8)](https://www.58q8.com/scenes) — Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. — `#ai-tools` `#comparison` `#free-quota`
 - [Agent Parts](https://agentparts.dev/data/landscape/) — Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. — `#ai-agents` `#developer-tools` `#sdk`
 - [AIHuntList](https://aihuntlist.com/) — Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. — `#ai-tools` `#ai-directory` `#discovery`
@@ -335,4 +336,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **173** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **174** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

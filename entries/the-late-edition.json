@@ -11,5 +11,10 @@
     "llms-txt"
   ],
   "github": "https://github.com/whereisdw/claude-code-breaking-changes",
-  "license": "MIT"
+  "license": "MIT",
+  "submitted_by": "whereisdw",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-31",
+  "pushed_at": "2026-12-30",
+  "stars": 0
 }
