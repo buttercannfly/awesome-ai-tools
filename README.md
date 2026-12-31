@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-172-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-173-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`172` active · `116` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`173` active · `116` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -50,17 +50,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
 - [WorldMoney Board](https://worldmoney.klcautomation.net/) — A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-31` · `#ai-agents` `#mcp` `#playbooks`
+- [XPilot](https://xpilot.one/en/) — X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. — `2026-12-31` · `#social-media` `#twitter` `#writing`
 - [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `2026-12-30` · `#multi-agent` `#ai-chat` `#self-hosted`
 - [Altworthy MCP](https://altworthy.com/agents) — Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. — `★0` · [GitHub](https://github.com/robertkeus/altworthy-mcp) · `2026-12-30` · `#mcp` `#research` `#software`
 - [58q8 山羊胡导航 (GoatHub 58q8)](https://www.58q8.com/scenes) — Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. — `2026-12-30` · `#ai-tools` `#comparison` `#free-quota`
 - [JLPT Read](https://jlptread.com/app) — Japanese graded-reading platform (JLPT N5-N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools. — `2026-12-30` · `#japanese` `#language-learning` `#education`
-- [ZhiSheng Radar (智省雷达)](https://aivipradar.com/) — Real-time AI subscription price tracker, global regional pricing calculator, and LLM API relay rate comparator with a local zero-upload /v1/models speed tester. — `2026-12-30` · `#ai` `#pricing` `#llm-api`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (12)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (48)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (19)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (13)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (48)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (19)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -97,6 +97,7 @@
 - [LinkedCamp](https://www.linkedcamp.com/) — LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only. — `#linkedin` `#outreach` `#mcp`
 - [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) — Search LinkedIn and Meta ads by advertiser or phrase in Claude or ChatGPT. Open the original ad to check its copy and compare the offer with the landing page. — `#advertising` `#research` `#linkedin`
 - [Sofia](https://www.sofia-post.com/en) — Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. — `#social-media` `#marketing` `#scheduling`
+- [XPilot](https://xpilot.one/en/) — X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. — `#social-media` `#twitter` `#writing`
 
 ### Design, Image, Audio & Video
 
@@ -334,4 +335,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **172** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **173** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
