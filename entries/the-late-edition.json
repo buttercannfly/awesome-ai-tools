@@ -1,0 +1,15 @@
+{
+  "name": "The Late Edition",
+  "url": "https://lidnight.app/en/intel/",
+  "description": "Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt.",
+  "category": "research-data",
+  "tags": [
+    "ai",
+    "coding-agents",
+    "changelog",
+    "rate-limits",
+    "llms-txt"
+  ],
+  "github": "https://github.com/whereisdw/claude-code-breaking-changes",
+  "license": "MIT"
+}
