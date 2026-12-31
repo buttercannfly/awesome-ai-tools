@@ -1,0 +1,22 @@
+{
+  "name": "Leadsets",
+  "url": "https://www.leadsets.ai",
+  "description": "Hosted MCP server and API that lets AI agents search and enrich B2B people and company data and verify work emails.",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "mcp",
+    "sales",
+    "b2b",
+    "enrichment",
+    "lead-generation"
+  ],
+  "github": "https://github.com/leadsets/leadsets-mcp",
+  "affiliation": true,
+  "submitted_by": "asveloper",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-31",
+  "pushed_at": "2026-12-07",
+  "stars": 0,
+  "license": "MIT"
+}
