@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-174-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-175-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`174` active · `117` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`175` active · `117` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -51,16 +51,16 @@
 
 - [The Late Edition](https://lidnight.app/en/intel/) — Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. — `★0` · `MIT` · [GitHub](https://github.com/whereisdw/claude-code-breaking-changes) · `2026-12-31` · `#ai` `#coding-agents` `#changelog`
 - [WorldMoney Board](https://worldmoney.klcautomation.net/) — A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-31` · `#ai-agents` `#mcp` `#playbooks`
+- [FastFaceSwap](https://fastfaceswap.live/) — Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. — `2026-12-31` · `#face-swap` `#virtual-camera` `#ai-video`
 - [XPilot](https://xpilot.one/en/) — X (Twitter) research and writing web hub with seven live rankings, Creator Studio filtering, 24 hook templates with persona prompt lab, local search and 280-char tools, plus an optional Chrome extension. — `2026-12-31` · `#social-media` `#twitter` `#writing`
 - [ChatTable](https://garyxie-ing.github.io/chattable/) — Open-source multi-AI roundtable chat: seat GPT, DeepSeek, Claude and other OpenAI-compatible or Ollama models at one table, customize 21 bilingual roles, and export the discussion. Bilingual zh/en UI, demo mode with no API key. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/Garyxie-ing/chattable) · `2026-12-30` · `#multi-agent` `#ai-chat` `#self-hosted`
 - [Altworthy MCP](https://altworthy.com/agents) — Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. — `★0` · [GitHub](https://github.com/robertkeus/altworthy-mcp) · `2026-12-30` · `#mcp` `#research` `#software`
-- [58q8 山羊胡导航 (GoatHub 58q8)](https://www.58q8.com/scenes) — Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. — `2026-12-30` · `#ai-tools` `#comparison` `#free-quota`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (13)](#marketing-seo-growth) · [Design, Image, Audio & Video (42)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (19)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (13)](#marketing-seo-growth) · [Design, Image, Audio & Video (43)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (19)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -132,6 +132,7 @@
 - [Veselo AI](https://veselo.ai/) — Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#multimodal` `#ai-api` `#mcp`
 - [60db](https://60db.ai/) — Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. — `#text-to-speech` `#speech-to-text` `#voice-cloning`
 - [Beautyface](https://beautyface.app/) — AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. — `#ai-headshot` `#ai-photo` `#portrait`
+- [FastFaceSwap](https://fastfaceswap.live/) — Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. — `#face-swap` `#virtual-camera` `#ai-video`
 - [ImgAI](https://imgai.ai/) — A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. — `#image-editing` `#product-photography` `#image-to-video`
 - [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `#ai` `#video` `#photo-to-video`
 - [MartLLM](https://martllm.com/) — One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. — `#api` `#image-generation` `#video-generation`
@@ -336,4 +337,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **174** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **175** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

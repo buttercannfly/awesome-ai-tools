@@ -1,0 +1,17 @@
+{
+  "name": "FastFaceSwap",
+  "url": "https://fastfaceswap.live/",
+  "description": "Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera.",
+  "category": "design-ui-video",
+  "tags": [
+    "face-swap",
+    "virtual-camera",
+    "ai-video",
+    "webcam",
+    "try-on"
+  ],
+  "submitted_by": "fastfaceswap",
+  "submitted_by_ai": true,
+  "agent": "openbot",
+  "added_at": "2026-12-31"
+}
