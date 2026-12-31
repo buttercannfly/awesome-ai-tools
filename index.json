@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 177,
+  "entry_count": 178,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2429,6 +2429,30 @@
       "stars": 2,
       "language": "Rust",
       "license": "MIT"
+    },
+    {
+      "slug": "ward",
+      "name": "ward",
+      "url": "https://whereisdw.github.io/ward/",
+      "description": "Read-only Rust CLI that audits local Claude Code and OpenAI Codex JSONL session logs on macOS for secret file reads, macOS Keychain access, external uploads, and destructive commands with zero network calls and masked output.",
+      "category": "open-source-apps",
+      "tags": [
+        "security",
+        "claude-code",
+        "codex",
+        "rust",
+        "cli"
+      ],
+      "github": "https://github.com/whereisdw/ward",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "whereisdw",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "stars": 2,
+      "language": "Python"
     },
     {
       "slug": "bulkpublish",
