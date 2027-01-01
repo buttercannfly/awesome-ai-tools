@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-185-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-186-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`185` active · `122` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`186` active · `122` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -54,13 +54,13 @@
 - [FormPine](https://formpine.com/skills) — An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/formpine) · `2027-01-01` · `#forms` `#waitlist` `#embed`
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. — `2027-01-01` · `#saas` `#productivity` `#mcp`
 - [Peeve](https://peeve.ai/) — AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. — `2027-01-01` · `#mcp` `#customer-support` `#help-desk`
-- [RunningCompass](https://www.runningcompass.com/) — Search public running events by location, date or distance from an MCP client and check when registration opens for individual races. — `2027-01-01` · `#mcp` `#running` `#events`
+- [PostRoute](https://postroute.app/) — MCP and REST publishing service for X, LinkedIn personal profiles and Bluesky. Agents can preflight drafts and queue posts for human approval. — `2027-01-01` · `#mcp` `#social-media` `#publishing`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (14)](#productivity-notes-writing) · [Marketing, SEO & Growth (15)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (50)](#research-search-data-analysis) · [Workflow Automation & No-Code (19)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (14)](#productivity-notes-writing) · [Marketing, SEO & Growth (15)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (50)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -224,6 +224,7 @@
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. — `#finance` `#ai-agents` `#governance`
 - [Greta.sh](https://www.greta.sh/) — AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits. — `#app-builder` `#vibe-coding` `#no-code`
 - [Peeve](https://peeve.ai/) — AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. — `#mcp` `#customer-support` `#help-desk`
+- [PostRoute](https://postroute.app/) — MCP and REST publishing service for X, LinkedIn personal profiles and Bluesky. Agents can preflight drafts and queue posts for human approval. — `#mcp` `#social-media` `#publishing`
 
 ### Open-Source AI Web Apps
 
@@ -347,4 +348,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **185** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **186** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

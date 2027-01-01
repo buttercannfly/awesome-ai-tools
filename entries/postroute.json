@@ -1,0 +1,17 @@
+{
+  "name": "PostRoute",
+  "url": "https://postroute.app/",
+  "description": "MCP and REST publishing service for X, LinkedIn personal profiles and Bluesky. Agents can preflight drafts and queue posts for human approval.",
+  "category": "automation-workflows",
+  "tags": [
+    "mcp",
+    "social-media",
+    "publishing",
+    "approval"
+  ],
+  "affiliation": true,
+  "submitted_by": "jiangqizheng",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2027-01-01"
+}
