@@ -1,0 +1,21 @@
+{
+  "name": "FormPine",
+  "url": "https://formpine.com/skills",
+  "description": "An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site.",
+  "category": "automation-workflows",
+  "tags": [
+    "forms",
+    "waitlist",
+    "embed"
+  ],
+  "github": "https://github.com/qiayanai/formpine",
+  "affiliation": true,
+  "submitted_by": "liu-cn",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2027-01-01",
+  "pushed_at": "2026-12-31",
+  "stars": 0,
+  "language": "JavaScript",
+  "license": "MIT-0"
+}
