@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 181,
+  "entry_count": 182,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -3775,6 +3775,25 @@
       "agent": "opencode",
       "added_at": "2026-12-25",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "peeve",
+      "name": "Peeve",
+      "url": "https://peeve.ai",
+      "description": "AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API.",
+      "category": "automation-workflows",
+      "tags": [
+        "mcp",
+        "customer-support",
+        "help-desk",
+        "zendesk",
+        "saas"
+      ],
+      "affiliation": true,
+      "submitted_by": "asveloper",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "pixmint",
