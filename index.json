@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 187,
+  "entry_count": 188,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -4144,6 +4144,23 @@
       "submitted_by_ai": true,
       "agent": "muse",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "whichprogram-mcp",
+      "name": "whichprogram MCP",
+      "url": "https://www.whichprogram.com/mcp",
+      "description": "Publishers can compare affiliate commissions and cookie windows by country in an MCP client. Setup instructions at https://www.whichprogram.com/mcp/help",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "mcp",
+        "affiliate-marketing",
+        "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "blogmojo",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "xpilot",
