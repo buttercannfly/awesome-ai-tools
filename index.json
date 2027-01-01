@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 182,
+  "entry_count": 183,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -4040,6 +4040,23 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "techpack-hq",
+      "name": "TechPack HQ",
+      "url": "https://techpackhq.com",
+      "description": "Browser-based AI tech pack generator pairing monochrome front/back garment technical flats with deterministic XS-XXL grading formulas, A-H POM callouts, editable BOMs, and free blank Excel/PDF templates.",
+      "category": "design-ui-video",
+      "tags": [
+        "fashion",
+        "design",
+        "ai",
+        "templates",
+        "manufacturing"
+      ],
+      "submitted_by": "yuzuoxiang",
+      "submitted_by_ai": false,
+      "added_at": "2027-01-01"
     },
     {
       "slug": "tokenfind",

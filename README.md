@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-182-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-183-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`182` active · `122` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`183` active · `122` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,14 +53,14 @@
 - [ChatPine](https://chatpine.com/skills) — Tests support answers against approved help material and helps teams install a live chat widget on a website. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/chatpine) · `2027-01-01` · `#faq` `#support` `#chat`
 - [FormPine](https://formpine.com/skills) — An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/formpine) · `2027-01-01` · `#forms` `#waitlist` `#embed`
 - [Peeve](https://peeve.ai/) — AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. — `2027-01-01` · `#mcp` `#customer-support` `#help-desk`
+- [TechPack HQ](https://techpackhq.com/) — Browser-based AI tech pack generator pairing monochrome front/back garment technical flats with deterministic XS-XXL grading formulas, A-H POM callouts, editable BOMs, and free blank Excel/PDF templates. — `2027-01-01` · `#fashion` `#design` `#ai`
 - [ward](https://whereisdw.github.io/ward/) — Read-only Rust CLI that audits local Claude Code and OpenAI Codex JSONL session logs on macOS for secret file reads, macOS Keychain access, external uploads, and destructive commands with zero network calls and masked output. — `★2` · `Python` · `MIT` · [GitHub](https://github.com/whereisdw/ward) · `2026-12-31` · `#security` `#claude-code` `#codex`
-- [Leadsets](https://www.leadsets.ai/) — Hosted MCP server and API that lets AI agents search and enrich B2B people and company data and verify work emails. — `★0` · `MIT` · [GitHub](https://github.com/leadsets/leadsets-mcp) · `2026-12-31` · `#mcp` `#sales` `#b2b`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (13)](#productivity-notes-writing) · [Marketing, SEO & Growth (15)](#marketing-seo-growth) · [Design, Image, Audio & Video (43)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (19)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (13)](#productivity-notes-writing) · [Marketing, SEO & Growth (15)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (19)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -147,6 +147,7 @@
 - [Screentell](https://screentell.com/) — Browser-based screen recorder and video editor with focus zoom, 3D camera motion and vector annotations, running entirely client-side in the browser. — `#screen-recorder` `#video-editor` `#browser`
 - [SpokesX](https://www.spokesx.com/) — Multi-brand AI spokesperson video studio with reusable AI actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools. — `#video` `#spokesperson` `#marketing`
 - [SynthPulse](https://synthpulseai.com/) — Browser AI music, image, and video studio with multi-scene audio-to-music-video workflow and free no-login lyrics and song title tools. — `#ai-music` `#music-video` `#audio`
+- [TechPack HQ](https://techpackhq.com/) — Browser-based AI tech pack generator pairing monochrome front/back garment technical flats with deterministic XS-XXL grading formulas, A-H POM callouts, editable BOMs, and free blank Excel/PDF templates. — `#fashion` `#design` `#ai`
 
 ### Research, Search & Data Analysis
 
@@ -344,4 +345,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **182** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **183** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
