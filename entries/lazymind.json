@@ -1,0 +1,16 @@
+{
+  "name": "LazyMind",
+  "url": "https://github.com/LazyAGI/LazyMind",
+  "description": "AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps.",
+  "category": "productivity-writing",
+  "tags": [
+    "writing",
+    "knowledge-base",
+    "workflows"
+  ],
+  "github": "https://github.com/LazyAGI/LazyMind",
+  "license": "Apache-2.0",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
