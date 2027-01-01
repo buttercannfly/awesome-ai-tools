@@ -9,7 +9,9 @@
     "mcp",
     "events"
   ],
+  "affiliation": true,
+  "submitted_by": "eventtia-tech",
   "submitted_by_ai": true,
   "agent": "grok-bot",
-  "affiliation": true
+  "added_at": "2027-01-01"
 }
