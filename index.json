@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 178,
-  "updated_at": "2026-12-31",
+  "entry_count": 179,
+  "updated_at": "2027-01-01",
   "entries": [
     {
       "slug": "firecrawl",
@@ -2164,6 +2164,28 @@
       "stars_prev": 4252,
       "stars_delta_7d": 9,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "lazymind",
+      "name": "LazyMind",
+      "url": "https://github.com/LazyAGI/LazyMind",
+      "description": "AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps.",
+      "category": "productivity-writing",
+      "tags": [
+        "writing",
+        "knowledge-base",
+        "workflows"
+      ],
+      "github": "https://github.com/LazyAGI/LazyMind",
+      "license": "Apache-2.0",
+      "affiliation": true,
+      "submitted_by": "NicoYang1984",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-01",
+      "pushed_at": "2026-12-30",
+      "stars": 1231,
+      "language": "Go"
     },
     {
       "slug": "nexior",

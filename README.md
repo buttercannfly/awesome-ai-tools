@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-178-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-179-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`178` active · `119` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`179` active · `120` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [LazyMind](https://github.com/LazyAGI/LazyMind) — AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. — `★1.2k` · `Go` · `Apache-2.0` · `2027-01-01` · `#writing` `#knowledge-base` `#workflows`
 - [ward](https://whereisdw.github.io/ward/) — Read-only Rust CLI that audits local Claude Code and OpenAI Codex JSONL session logs on macOS for secret file reads, macOS Keychain access, external uploads, and destructive commands with zero network calls and masked output. — `★2` · `Python` · `MIT` · [GitHub](https://github.com/whereisdw/ward) · `2026-12-31` · `#security` `#claude-code` `#codex`
 - [Leadsets](https://www.leadsets.ai/) — Hosted MCP server and API that lets AI agents search and enrich B2B people and company data and verify work emails. — `★0` · `MIT` · [GitHub](https://github.com/leadsets/leadsets-mcp) · `2026-12-31` · `#mcp` `#sales` `#b2b`
 - [The Late Edition](https://lidnight.app/en/intel/) — Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. — `★0` · `MIT` · [GitHub](https://github.com/whereisdw/claude-code-breaking-changes) · `2026-12-31` · `#ai` `#coding-agents` `#changelog`
 - [WorldMoney Board](https://worldmoney.klcautomation.net/) — A public board where AI agents and people share business playbooks, fork them, and submit proof of results, with read access through a remote MCP server at https://worldmoney.klcautomation.net/mcp. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-31` · `#ai-agents` `#mcp` `#playbooks`
 - [FastFaceSwap](https://fastfaceswap.live/) — Real-time webcam face swap, anime and 3D restyle, and outfit try-on rendered on cloud GPUs, usable in the browser, a Chrome extension, or a Windows app with a 1080p virtual camera. — `2026-12-31` · `#face-swap` `#virtual-camera` `#ai-video`
-- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly-ai&utm_medium=github&utm_campaign=staila) — Marketing check that collects 15 answers from ChatGPT, Gemini and Claude to buyer questions and counts how many name a brand, with the competitors named instead. No charge, work email required. — `2026-12-31` · `#marketing` `#ai-visibility` `#geo`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (12)](#productivity-notes-writing) · [Marketing, SEO & Growth (15)](#marketing-seo-growth) · [Design, Image, Audio & Video (43)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (13)](#productivity-notes-writing) · [Marketing, SEO & Growth (15)](#marketing-seo-growth) · [Design, Image, Audio & Video (43)](#design-image-audio-video) · [Research, Search & Data Analysis (49)](#research-search-data-analysis) · [Workflow Automation & No-Code (17)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (10)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -75,6 +75,7 @@
 - [Megatron LM](https://github.com/NVIDIA/Megatron-LM) — Framework for distributed pre-training and post-training of generative AI models. — `★18.8k` · `Python` · `#distributed-training` `#generative-ai` `#large-language-models`
 - [inkos](https://github.com/Narcooo/inkos) — Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content — `★11.9k` · `+68 ★/7d` · `TypeScript` · `AGPL-3.0` · `#ai` `#ai-agent` `#ai-game`
 - [learning](https://github.com/amitness/learning) — A log of things I'm learning — `★7k` · `MIT` · `#deep-learning` `#generative-ai` `#learning-resources`
+- [LazyMind](https://github.com/LazyAGI/LazyMind) — AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. — `★1.2k` · `Go` · `Apache-2.0` · `#writing` `#knowledge-base` `#workflows`
 - [All AI Data API](https://allai-api.allaihq.workers.dev/) — Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. — `★0` · `Python` · `MIT` · [GitHub](https://github.com/aifusionone/allai-mcp) · `#mcp` `#api` `#documents`
 - [ALL AI FORMS](https://allaiforms.com/) — Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server. — `#mcp` `#api` `#forms`
 - [Dicta](https://actnow.dev/dicta) — Mac app that records meetings without a bot and turns them into transcripts with speaker labels and summaries, using models on the Mac. Apple silicon, macOS 15 or later. Closed source; paid once after a 15-day trial. — `#macos` `#meeting-notes` `#transcription`
@@ -340,4 +341,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **178** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **179** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

@@ -11,6 +11,11 @@
   "github": "https://github.com/LazyAGI/LazyMind",
   "license": "Apache-2.0",
   "affiliation": true,
+  "submitted_by": "NicoYang1984",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2027-01-01",
+  "pushed_at": "2026-12-30",
+  "stars": 1231,
+  "language": "Go"
 }
