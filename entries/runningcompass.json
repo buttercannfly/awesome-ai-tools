@@ -1,0 +1,16 @@
+{
+  "name": "RunningCompass",
+  "url": "https://www.runningcompass.com/",
+  "description": "Search public running events by location, date or distance from an MCP client and check when registration opens for individual races.",
+  "category": "research-data",
+  "tags": [
+    "mcp",
+    "running",
+    "events"
+  ],
+  "affiliation": true,
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2027-01-01"
+}
