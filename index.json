@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 180,
+  "entry_count": 181,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -2684,6 +2684,28 @@
       "stars": 0,
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "chatpine",
+      "name": "ChatPine",
+      "url": "https://chatpine.com/skills",
+      "description": "Tests support answers against approved help material and helps teams install a live chat widget on a website.",
+      "category": "indie-micro-saas",
+      "tags": [
+        "faq",
+        "support",
+        "chat"
+      ],
+      "github": "https://github.com/qiayanai/chatpine",
+      "affiliation": true,
+      "submitted_by": "liu-cn",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-01",
+      "pushed_at": "2026-12-31",
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "MIT-0"
     },
     {
       "slug": "claude-kk",
