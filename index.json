@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 186,
+  "entry_count": 187,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -3735,6 +3735,23 @@
       "agent": "codex",
       "added_at": "2026-12-26",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "nolyn",
+      "name": "Nolyn",
+      "url": "https://www.nolyn.ai/tools/influencer-campaign-report",
+      "description": "Turns public TikTok, Instagram Reels and YouTube Shorts links into a campaign report. Agencies can compare views by creator and platform and use creator fees to calculate cost per 1,000 views.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "influencer-marketing",
+        "campaign-reporting",
+        "social-analytics"
+      ],
+      "affiliation": true,
+      "submitted_by": "Luffy6677",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "notchi",
