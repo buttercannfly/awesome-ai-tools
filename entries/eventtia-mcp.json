@@ -1,0 +1,15 @@
+{
+  "name": "Eventtia MCP",
+  "url": "https://www.eventtia.com/mcp-server/",
+  "description": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+  "category": "productivity-writing",
+  "tags": [
+    "saas",
+    "productivity",
+    "mcp",
+    "events"
+  ],
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "affiliation": true
+}
