@@ -87,6 +87,7 @@
 - [NotchNook Pro](https://notchnook.pro/) — NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch. — `#macos` `#claude-code` `#codex`
 - [Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/) — Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission. — `#mcp` `#writing` `#fiction`
 - [Take Dictation](https://takedictation.com/) — Paid Mac app for on-device English dictation at the cursor. Transcription and cleanup run locally on Apple silicon with macOS 26 or later. Includes a 14-day trial without a credit card. — `#macos` `#dictation` `#speech-to-text`
+| [**Alook**](https://github.com/alookai/alook) | Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents (https://alook.ai/claude-group-chat) | ★1.7k |
 
 ### Marketing, SEO & Growth
 
