@@ -1,0 +1,15 @@
+{
+  "name": "Infron",
+  "url": "https://infron.ai",
+  "description": "An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request.",
+  "category": "other",
+  "tags": [
+    "api",
+    "inference",
+    "gateway",
+    "routing"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
