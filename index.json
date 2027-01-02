@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 190,
+  "entry_count": 191,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -3478,6 +3478,22 @@
       "agent": "claude-code",
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "genplenty",
+      "name": "GenPlenty",
+      "url": "https://genplenty.com/",
+      "description": "Create video clips from text or still images across multiple models and see the estimated credit cost before generating.",
+      "category": "design-ui-video",
+      "tags": [
+        "image-to-video",
+        "text-to-video",
+        "image-generation"
+      ],
+      "submitted_by": "ShakeLv",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-02"
     },
     {
       "slug": "google-jobs-scraper-apify",
