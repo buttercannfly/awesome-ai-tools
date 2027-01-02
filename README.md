@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-194-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-195-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`194` active · `122` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`195` active · `123` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [CarsXE MCP Server](https://carsxe.com/?source=buttercannfly_ai_tools) — MCP server that lets AI assistants look up vehicle specifications, decode VINs and license plates, and check vehicle history, recalls, lien and theft records, market values and vehicle images. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/carsxe/carsxe-mcp-server) · `2027-01-02` · `#mcp` `#vehicle-data` `#ai`
 - [AdsCrawl](https://www.adscrawl.net/) — Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. — `2027-01-02` · `#browser-automation` `#web-scraping` `#api`
 - [GenPlenty](https://genplenty.com/) — Create video clips from text or still images across multiple models and see the estimated credit cost before generating. — `2027-01-02` · `#image-to-video` `#text-to-video` `#image-generation`
 - [Infron](https://infron.ai/) — An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. — `2027-01-02` · `#api` `#inference` `#gateway`
 - [Magic Dock](https://magicdock.app/) — Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. — `2027-01-02` · `#macos` `#claude-code` `#widgets`
 - [NotchNook for Windows](https://notchnook.win/) — NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen. — `2027-01-02` · `#windows` `#claude-code` `#codex`
-- [NotchNook Pro](https://notchnook.pro/) — NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch. — `2027-01-02` · `#macos` `#claude-code` `#codex`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (17)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (45)](#design-image-audio-video) · [Research, Search & Data Analysis (51)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
+[Productivity, Notes & Writing (17)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (45)](#design-image-audio-video) · [Research, Search & Data Analysis (52)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
 
 ---
 
@@ -188,6 +188,7 @@
 - [Hands On AI Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering) — A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases. — `★4.3k` · `+9 ★/7d` · `Python` · `#agents` `#ai` `#ai-agents`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — 16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★7` · `+1 ★/7d` · `CC-BY-4.0` · `#health` `#calculators` `#mcp`
 - [AI K-Stock Data](https://aikstockdata.com/) — Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. — `★6` · `JavaScript` · `MIT` · [GitHub](https://github.com/na77tech-creator/aikstockdata) · `#mcp` `#finance` `#korean-stocks`
+- [CarsXE MCP Server](https://carsxe.com/?source=buttercannfly_ai_tools) — MCP server that lets AI assistants look up vehicle specifications, decode VINs and license plates, and check vehicle history, recalls, lien and theft records, market values and vehicle images. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/carsxe/carsxe-mcp-server) · `#mcp` `#vehicle-data` `#ai`
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. — `★0` · `MIT` · [GitHub](https://github.com/aifusionone/aifusionone-mcp) · `#mcp` `#api` `#research`
 - [Altworthy MCP](https://altworthy.com/agents) — Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. — `★0` · [GitHub](https://github.com/robertkeus/altworthy-mcp) · `#mcp` `#research` `#software`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and REST API with 18 live read-only web data tools for App Store, Google Play, Shopify, ATS job boards, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `#mcp` `#web-data` `#api`
@@ -356,4 +357,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **194** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **195** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_

@@ -11,6 +11,11 @@
   "github": "https://github.com/carsxe/carsxe-mcp-server",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "0marwalied",
   "submitted_by_ai": true,
-  "agent": "claude-code"
+  "agent": "claude-code",
+  "added_at": "2027-01-02",
+  "pushed_at": "2027-01-02",
+  "stars": 1,
+  "language": "TypeScript"
 }
