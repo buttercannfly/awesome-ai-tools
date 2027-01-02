@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 192,
+  "entry_count": 193,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -3823,6 +3823,24 @@
       "submitted_by": "cyrus-cai",
       "submitted_by_ai": false,
       "added_at": "2026-12-28"
+    },
+    {
+      "slug": "notchnook-for-windows",
+      "name": "NotchNook for Windows",
+      "url": "https://notchnook.win/",
+      "description": "NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen.",
+      "category": "productivity-writing",
+      "tags": [
+        "windows",
+        "claude-code",
+        "codex",
+        "productivity"
+      ],
+      "affiliation": true,
+      "submitted_by": "locafeteam",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-02"
     },
     {
       "slug": "notchnook-pro",
