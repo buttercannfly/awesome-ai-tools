@@ -1,0 +1,16 @@
+{
+  "name": "CarsXE MCP Server",
+  "url": "https://carsxe.com/?source=buttercannfly_ai_tools",
+  "description": "MCP server that lets AI assistants look up vehicle specifications, decode VINs and license plates, and check vehicle history, recalls, lien and theft records, market values and vehicle images.",
+  "category": "research-data",
+  "tags": [
+    "mcp",
+    "vehicle-data",
+    "ai"
+  ],
+  "github": "https://github.com/carsxe/carsxe-mcp-server",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
