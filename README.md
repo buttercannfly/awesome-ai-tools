@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-195-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-196-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`195` active · `123` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`196` active · `124` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -50,17 +50,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
 - [CarsXE MCP Server](https://carsxe.com/?source=buttercannfly_ai_tools) — MCP server that lets AI assistants look up vehicle specifications, decode VINs and license plates, and check vehicle history, recalls, lien and theft records, market values and vehicle images. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/carsxe/carsxe-mcp-server) · `2027-01-02` · `#mcp` `#vehicle-data` `#ai`
+- [iShine B2B MCP](https://mcp.iplmanufacturer.com/) — Hosted MCP server with public B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specs, MOQ, certifications, order terms and return policy. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) · `2027-01-02` · `#mcp` `#b2b` `#sourcing`
 - [AdsCrawl](https://www.adscrawl.net/) — Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. — `2027-01-02` · `#browser-automation` `#web-scraping` `#api`
 - [GenPlenty](https://genplenty.com/) — Create video clips from text or still images across multiple models and see the estimated credit cost before generating. — `2027-01-02` · `#image-to-video` `#text-to-video` `#image-generation`
 - [Infron](https://infron.ai/) — An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. — `2027-01-02` · `#api` `#inference` `#gateway`
 - [Magic Dock](https://magicdock.app/) — Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. — `2027-01-02` · `#macos` `#claude-code` `#widgets`
-- [NotchNook for Windows](https://notchnook.win/) — NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen. — `2027-01-02` · `#windows` `#claude-code` `#codex`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (17)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (45)](#design-image-audio-video) · [Research, Search & Data Analysis (52)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
+[Productivity, Notes & Writing (17)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (45)](#design-image-audio-video) · [Research, Search & Data Analysis (53)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
 
 ---
 
@@ -192,6 +192,7 @@
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. — `★0` · `MIT` · [GitHub](https://github.com/aifusionone/aifusionone-mcp) · `#mcp` `#api` `#research`
 - [Altworthy MCP](https://altworthy.com/agents) — Lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. — `★0` · [GitHub](https://github.com/robertkeus/altworthy-mcp) · `#mcp` `#research` `#software`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote MCP server and REST API with 18 live read-only web data tools for App Store, Google Play, Shopify, ATS job boards, Chrome Web Store, Y Combinator, Hacker News, and Bluesky. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `#mcp` `#web-data` `#api`
+- [iShine B2B MCP](https://mcp.iplmanufacturer.com/) — Hosted MCP server with public B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specs, MOQ, certifications, order terms and return policy. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) · `#mcp` `#b2b` `#sourcing`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/) — Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. — `★0` · [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) · `#crypto` `#news` `#mcp`
 - [Shuka Planet](https://shukaplanet.com/) — Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. — `★0` · `HTML` · [GitHub](https://github.com/xwdeshenghuo/ai-subscription-price-compare) · `#price-comparison` `#subscriptions` `#ai-tools`
 - [SpideyData](https://kieapi.com/) — Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `#serp` `#seo` `#mcp`
@@ -357,4 +358,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **195** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **196** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_

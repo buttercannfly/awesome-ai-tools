@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 195,
+  "entry_count": 196,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -2816,6 +2816,30 @@
       "stars": 0,
       "language": "JavaScript",
       "license": "MIT-0"
+    },
+    {
+      "slug": "ishine-b2b-mcp",
+      "name": "iShine B2B MCP",
+      "url": "https://mcp.iplmanufacturer.com/",
+      "description": "Hosted MCP server with public B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specs, MOQ, certifications, order terms and return policy.",
+      "category": "research-data",
+      "tags": [
+        "mcp",
+        "b2b",
+        "sourcing",
+        "manufacturing",
+        "ipl"
+      ],
+      "github": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "WHONOTDESIGNIT",
+      "submitted_by_ai": true,
+      "agent": "minimax-code",
+      "added_at": "2027-01-02",
+      "pushed_at": "2027-01-02",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "leadsets",
