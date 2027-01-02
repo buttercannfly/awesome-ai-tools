@@ -25,7 +25,7 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/submit.schema.json
-- Complete JSON Index (188 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json
+- Complete JSON Index (189 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - https://github.com/buttercannfly/awesome-saas-directories — SaaS Launch Platforms, AI Directories & Indie Distribution Sites
 - https://github.com/buttercannfly/awesome-seo-tools — Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
 
-## Top Active Entries (60 / 188)
+## Top Active Entries (60 / 189)
 - [Kylrix](https://kylrix.tech) [★20] (open-source-apps): Open-source local-first workspace for AI agents combining persistent memory, ideas, goals, and a client-side encrypted secrets vault over MCP.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) [★2] (open-source-apps): Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) [★225k] (research-data): Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.
@@ -96,4 +96,4 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - [morphic](https://github.com/miurla/morphic) [★9.4k] (design-ui-video): An AI-powered search engine with a generative UI
 - [BentoML](https://github.com/bentoml/BentoML) [★9k] (automation-workflows): The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!
 
-_(Showing top 60 of 188 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 189 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json for the complete catalog.)_

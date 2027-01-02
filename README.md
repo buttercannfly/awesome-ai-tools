@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-188-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-189-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`188` active · `122` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`189` active · `122` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [Infron](https://infron.ai/) — An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. — `2027-01-02` · `#api` `#inference` `#gateway`
 - [LazyMind](https://github.com/LazyAGI/LazyMind) — AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. — `★1.2k` · `Go` · `Apache-2.0` · `2027-01-01` · `#writing` `#knowledge-base` `#workflows`
 - [ChatPine](https://chatpine.com/skills) — Tests support answers against approved help material and helps teams install a live chat widget on a website. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/chatpine) · `2027-01-01` · `#faq` `#support` `#chat`
 - [FormPine](https://formpine.com/skills) — An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/formpine) · `2027-01-01` · `#forms` `#waitlist` `#embed`
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. — `2027-01-01` · `#saas` `#productivity` `#mcp`
 - [Nolyn](https://www.nolyn.ai/tools/influencer-campaign-report) — Turns public TikTok, Instagram Reels and YouTube Shorts links into a campaign report. Agencies can compare views by creator and platform and use creator fees to calculate cost per 1,000 views. — `2027-01-01` · `#influencer-marketing` `#campaign-reporting` `#social-analytics`
-- [Peeve](https://peeve.ai/) — AI customer support agent that replaces your help desk, or syncs with Zendesk. Remote Streamable HTTP MCP server with 81 tools and a REST API. — `2027-01-01` · `#mcp` `#customer-support` `#help-desk`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (14)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (50)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (14)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (50)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
 
 ---
 
@@ -276,6 +276,7 @@
 - [Embabel Agent](https://github.com/embabel/embabel-agent) — Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/ — `★4.6k` · `+3 ★/7d` · `Kotlin` · `Apache-2.0` · `#agent` `#agentic-ai` `#agents`
 - [Apidly Cloud](https://apidly.com/) — GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. — `#gpu` `#inference` `#infrastructure`
 - [Aura Effects](https://auraeffects.com/) — Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse).
+- [Infron](https://infron.ai/) — An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. — `#api` `#inference` `#gateway`
 - [MixAI](https://imixai.xyz/) — A paid API for using chat and image generation models. Developers can compare route prices and check supported request formats in the public model catalog. — `#api` `#llm` `#image-generation`
 - [SealedIn](https://sealedin.ai/) — Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid. — `#privacy` `#ai-router` `#mcp`
 - [Seb AI](https://sebaioffical.lovable.app/) — AI chat provider with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1 models. — `#chatbot` `#llm` `#ai-chat`
@@ -350,4 +351,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **188** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **189** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
