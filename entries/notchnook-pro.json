@@ -1,0 +1,17 @@
+{
+  "name": "NotchNook Pro",
+  "url": "https://notchnook.pro/",
+  "description": "NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch.",
+  "category": "productivity-writing",
+  "tags": [
+    "macos",
+    "claude-code",
+    "codex",
+    "productivity"
+  ],
+  "affiliation": true,
+  "submitted_by": "locafeteam",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2027-01-02"
+}
