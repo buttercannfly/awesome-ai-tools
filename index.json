@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 193,
+  "entry_count": 194,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -3750,6 +3750,24 @@
       "agent": "codex",
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "magic-dock",
+      "name": "Magic Dock",
+      "url": "https://magicdock.app/",
+      "description": "Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes.",
+      "category": "productivity-writing",
+      "tags": [
+        "macos",
+        "claude-code",
+        "widgets",
+        "productivity"
+      ],
+      "affiliation": true,
+      "submitted_by": "locafeteam",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-02"
     },
     {
       "slug": "martllm",

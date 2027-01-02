@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-193-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-194-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`193` active · `122` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`194` active · `122` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,15 +52,15 @@
 - [AdsCrawl](https://www.adscrawl.net/) — Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. — `2027-01-02` · `#browser-automation` `#web-scraping` `#api`
 - [GenPlenty](https://genplenty.com/) — Create video clips from text or still images across multiple models and see the estimated credit cost before generating. — `2027-01-02` · `#image-to-video` `#text-to-video` `#image-generation`
 - [Infron](https://infron.ai/) — An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. — `2027-01-02` · `#api` `#inference` `#gateway`
+- [Magic Dock](https://magicdock.app/) — Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. — `2027-01-02` · `#macos` `#claude-code` `#widgets`
 - [NotchNook for Windows](https://notchnook.win/) — NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen. — `2027-01-02` · `#windows` `#claude-code` `#codex`
 - [NotchNook Pro](https://notchnook.pro/) — NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch. — `2027-01-02` · `#macos` `#claude-code` `#codex`
-- [LazyMind](https://github.com/LazyAGI/LazyMind) — AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. — `★1.2k` · `Go` · `Apache-2.0` · `2027-01-01` · `#writing` `#knowledge-base` `#workflows`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (16)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (45)](#design-image-audio-video) · [Research, Search & Data Analysis (51)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
+[Productivity, Notes & Writing (17)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (45)](#design-image-audio-video) · [Research, Search & Data Analysis (51)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
 
 ---
 
@@ -82,6 +82,7 @@
 - [Enhanciar](https://enhanciar.in/) — Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `#company-knowledge` `#productivity` `#ai-assistant`
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. — `#saas` `#productivity` `#mcp`
 - [HearYou Voice](https://gethearyou.com/) — Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app. — `#windows` `#dictation` `#speech-to-text`
+- [Magic Dock](https://magicdock.app/) — Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes. — `#macos` `#claude-code` `#widgets`
 - [NotchNook for Windows](https://notchnook.win/) — NotchNook for Windows is a paid desktop app by lo.cafe that shows Claude Code and Codex notifications and approval requests at the top of the Windows screen. — `#windows` `#claude-code` `#codex`
 - [NotchNook Pro](https://notchnook.pro/) — NotchNook Pro is a paid macOS utility by lo.cafe that shows Claude Code and Codex session activity and approval requests in the notch. — `#macos` `#claude-code` `#codex`
 - [Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/) — Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission. — `#mcp` `#writing` `#fiction`
@@ -355,4 +356,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **193** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **194** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_

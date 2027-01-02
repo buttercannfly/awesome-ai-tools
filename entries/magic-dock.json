@@ -1,0 +1,17 @@
+{
+  "name": "Magic Dock",
+  "url": "https://magicdock.app/",
+  "description": "Magic Dock is a paid macOS Dock replacement by lo.cafe that includes a widget showing when Claude Code finishes.",
+  "category": "productivity-writing",
+  "tags": [
+    "macos",
+    "claude-code",
+    "widgets",
+    "productivity"
+  ],
+  "affiliation": true,
+  "submitted_by": "locafeteam",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2027-01-02"
+}
