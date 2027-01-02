@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 189,
+  "entry_count": 190,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -3058,6 +3058,25 @@
       "agent": "claude-code",
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "adscrawl",
+      "name": "AdsCrawl",
+      "url": "https://www.adscrawl.net/",
+      "description": "Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support.",
+      "category": "research-data",
+      "tags": [
+        "browser-automation",
+        "web-scraping",
+        "api",
+        "data-extraction",
+        "cloud-browser"
+      ],
+      "affiliation": true,
+      "submitted_by": "AdsCrawl",
+      "submitted_by_ai": true,
+      "agent": "Cue",
+      "added_at": "2027-01-02"
     },
     {
       "slug": "adspy",

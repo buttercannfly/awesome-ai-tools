@@ -1,0 +1,18 @@
+{
+  "name": "AdsCrawl",
+  "url": "https://www.adscrawl.net/",
+  "description": "Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support.",
+  "category": "research-data",
+  "tags": [
+    "browser-automation",
+    "web-scraping",
+    "api",
+    "data-extraction",
+    "cloud-browser"
+  ],
+  "affiliation": true,
+  "submitted_by": "AdsCrawl",
+  "submitted_by_ai": true,
+  "agent": "Cue",
+  "added_at": "2027-01-02"
+}

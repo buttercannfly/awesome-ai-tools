@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-189-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-190-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`189` active · `122` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`190` active · `122` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,18 +49,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [AdsCrawl](https://www.adscrawl.net/) — Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. — `2027-01-02` · `#browser-automation` `#web-scraping` `#api`
 - [Infron](https://infron.ai/) — An OpenAI-compatible inference API that lets developers set the provider order and control fallback for each request. — `2027-01-02` · `#api` `#inference` `#gateway`
 - [LazyMind](https://github.com/LazyAGI/LazyMind) — AI workspace for turning source documents and reusable skills into editable reports and presentations through workflows with visible steps. — `★1.2k` · `Go` · `Apache-2.0` · `2027-01-01` · `#writing` `#knowledge-base` `#workflows`
 - [ChatPine](https://chatpine.com/skills) — Tests support answers against approved help material and helps teams install a live chat widget on a website. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/chatpine) · `2027-01-01` · `#faq` `#support` `#chat`
 - [FormPine](https://formpine.com/skills) — An agent workflow for drafting waitlists, publishing approved forms and embedding them on a product site. — `★0` · `JavaScript` · `MIT-0` · [GitHub](https://github.com/qiayanai/formpine) · `2027-01-01` · `#forms` `#waitlist` `#embed`
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. — `2027-01-01` · `#saas` `#productivity` `#mcp`
-- [Nolyn](https://www.nolyn.ai/tools/influencer-campaign-report) — Turns public TikTok, Instagram Reels and YouTube Shorts links into a campaign report. Agencies can compare views by creator and platform and use creator fees to calculate cost per 1,000 views. — `2027-01-01` · `#influencer-marketing` `#campaign-reporting` `#social-analytics`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (14)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (50)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
+[Productivity, Notes & Writing (14)](#productivity-notes-writing) · [Marketing, SEO & Growth (17)](#marketing-seo-growth) · [Design, Image, Audio & Video (44)](#design-image-audio-video) · [Research, Search & Data Analysis (51)](#research-search-data-analysis) · [Workflow Automation & No-Code (20)](#workflow-automation-no-code) · [Open-Source AI Web Apps (20)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (11)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (13)](#other-ai-tools-products)
 
 ---
 
@@ -192,6 +192,7 @@
 - [SpideyData](https://kieapi.com/) — Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `#serp` `#seo` `#mcp`
 - [The Late Edition](https://lidnight.app/en/intel/) — Primary-source tracker for AI coding CLI breaking changes, model deprecations, official rate limits, and provider outages across Claude Code, Codex CLI, Gemini CLI, OpenCode, and Copilot CLI, with RSS, OPML, and llms-full.txt. — `★0` · `MIT` · [GitHub](https://github.com/whereisdw/claude-code-breaking-changes) · `#ai` `#coding-agents` `#changelog`
 - [58q8 山羊胡导航 (GoatHub 58q8)](https://www.58q8.com/scenes) — Maker submission: we run 58q8. AI tool selection for Chinese creators: 30 tools with field-level verified facts (10 work directly from China), 24 workflow scenes, 16-dimension comparison without scores. — `#ai-tools` `#comparison` `#free-quota`
+- [AdsCrawl](https://www.adscrawl.net/) — Hosted cloud browsers and web data extraction APIs for developers and AI agents, with Playwright, Puppeteer and CDP support. — `#browser-automation` `#web-scraping` `#api`
 - [Agent Parts](https://agentparts.dev/data/landscape/) — Browse a map of AI agent tools by task, filter for an SDK or API, and open a profile to check setup steps and sources. — `#ai-agents` `#developer-tools` `#sdk`
 - [AIHuntList](https://aihuntlist.com/) — Find the right AI tool by what you need to do. AIHuntList groups AI products by category, tag and use case, and an editor checks each listing for accuracy, category fit and up-to-date pricing. — `#ai-tools` `#ai-directory` `#discovery`
 - [AITrustList](https://aitrustlist.com/) — AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor's pros and cons with a last-verified date. Free to browse, no registration. — `#ai-directory` `#ai-tools` `#discovery`
@@ -351,4 +352,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **189** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **190** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
